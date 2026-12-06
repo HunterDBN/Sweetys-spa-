@@ -19,7 +19,7 @@ const css = `*{margin:0;box-sizing:border-box}body{width:1080px;height:1350px;ov
 .bg{position:absolute;inset:0;background-size:cover;background-position:center}
 .logo{border-radius:26px;overflow:hidden;box-shadow:0 10px 30px rgba(120,60,80,.18);background:#fbf6f2}
 .logo img{width:100%;height:100%;object-fit:cover;display:block}
-.pill{display:inline-block;background:#e0789a;color:#fff;font-family:Montserrat,sans-serif;font-weight:700;font-size:34px;padding:12px 34px;border-radius:999px}
+.pill{display:inline-block;white-space:nowrap;background:#e0789a;color:#fff;font-family:Montserrat,sans-serif;font-weight:700;font-size:34px;padding:12px 34px;border-radius:999px}
 .pill s{font-weight:600;opacity:.8;font-size:26px;margin-left:8px}
 .url{font-family:Montserrat,sans-serif;font-weight:800;font-size:58px;color:#6b2c45;letter-spacing:.5px}
 .kicker{font-family:Montserrat,sans-serif;font-weight:700;font-size:24px;letter-spacing:5px;text-transform:uppercase;color:#c25a7f}`;
@@ -53,7 +53,44 @@ function split(s) {
 ${s.note ? `<div style="font-family:Montserrat,sans-serif;font-weight:600;font-size:22px;color:#8a5a6a;margin-top:22px">${esc(s.note)}</div>` : ''}</div>
 <div style="position:absolute;left:0;right:0;bottom:0;height:130px;background:#e9b9c6;display:flex;align-items:center;justify-content:center"><div class="url">sweetysspa.com</div></div>`;
 }
-const L = { card, arch, split };
+
+// Carousel product slide: shared background (bg), logo top-left corner, photo large, name + price, URL. s.idx/s.of for dots.
+function dots(s){ if(!s.of) return ''; let h=''; for(let i=1;i<=s.of;i++) h+=`<span style="display:inline-block;width:14px;height:14px;border-radius:50%;margin:0 6px;background:${i===s.idx?'#c25a7f':'rgba(194,90,127,.3)'}"></span>`; return `<div style="position:absolute;left:0;right:0;bottom:150px;text-align:center">${h}</div>`; }
+function slideBg(s){ return s.bg ? `<div class="bg" style="background-image:url(${url(bgPath(s.bg))})"></div><div class="bg" style="background:rgba(255,248,244,.35)"></div>` : `<div class="bg" style="background:radial-gradient(circle at 30% 0%,#fdf3ee 0,#f6dedd 60%,#efcdd0 100%)"></div>`; }
+function slide(s) {
+  return `${slideBg(s)}
+<div class="logo" style="position:absolute;left:50px;top:44px;width:250px;height:208px"><img src="${LOGO}" style="object-position:center 40%;transform:scale(1.25)"></div>
+${s.kicker ? `<div class="kicker" style="position:absolute;right:60px;top:70px;text-align:right;text-shadow:0 0 12px #fff8f4">${esc(s.kicker)}</div>` : ''}
+${s.headline ? `<div style="position:absolute;right:60px;top:115px;width:640px;text-align:right;font-style:italic;font-size:50px;line-height:1.1;color:#6b2c45;text-shadow:0 0 18px #fff8f4,0 0 8px #fff8f4">${s.headline}</div>` : ''}
+<div style="position:absolute;left:160px;top:290px;width:760px;height:640px;border-radius:30px;border:9px solid #fff;overflow:hidden;background:#fff;box-shadow:0 16px 44px rgba(90,40,60,.25)"><img src="${url(s.photo)}" style="width:100%;height:100%;object-fit:cover;object-position:${s.pos||'center'}"></div>
+<div style="position:absolute;left:70px;right:70px;top:960px;height:210px;background:rgba(255,250,248,.92);border-radius:28px;display:flex;flex-direction:column;align-items:center;justify-content:space-evenly;padding:10px 40px;text-align:center">
+<div style="font-size:${s.name.length>90?27:s.name.length>45?32:38}px;line-height:1.2">${esc(s.name)}</div>${priceHtml(s)}</div>
+${dots(s)}
+<div style="position:absolute;left:0;right:0;bottom:0;height:120px;background:rgba(107,44,69,.94);display:flex;align-items:center;justify-content:center"><div class="url" style="color:#fff">sweetysspa.com</div></div>`;
+}
+// Carousel end slide: big centered logo, business name, URL.
+function end(s) {
+  return `${slideBg(s)}
+<div class="logo" style="position:absolute;left:240px;top:250px;width:600px;height:500px"><img src="${LOGO}" style="object-position:center 40%;transform:scale(1.25)"></div>
+<div style="position:absolute;left:0;right:0;top:800px;text-align:center;font-size:72px;color:#6b2c45;text-shadow:0 0 18px #fff8f4">Sweety's Spa</div>
+<div style="position:absolute;left:0;right:0;top:900px;text-align:center;font-style:italic;font-size:38px;color:#7a3550;text-shadow:0 0 14px #fff8f4">${esc(s.headline||'Your Everyday Escaped. Delivered.')}</div>
+<div style="position:absolute;left:190px;right:190px;top:1010px;height:120px;background:#fffaf7;border-radius:999px;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 30px rgba(90,40,60,.18)"><div class="url" style="font-size:64px">sweetysspa.com</div></div>
+${dots(s)}`;
+}
+// Informational post: headline, numbered steps, product photo, name + price, logo, URL.
+function info(s) {
+  const steps = s.steps.map((t,i)=>`<div style="display:flex;gap:22px;align-items:flex-start;margin-bottom:40px"><div style="flex:none;width:58px;height:58px;border-radius:50%;background:#e0789a;color:#fff;font-family:Montserrat,sans-serif;font-weight:800;font-size:28px;display:flex;align-items:center;justify-content:center">${i+1}</div><div style="font-family:Montserrat,sans-serif;font-weight:600;font-size:29px;line-height:1.4;color:#4a2a35;padding-top:6px">${esc(t)}</div></div>`).join('');
+  return `<div class="bg" style="background:#fbf3ee"></div>
+<div class="logo" style="position:absolute;right:50px;top:44px;width:230px;height:192px"><img src="${LOGO}" style="object-position:center 40%;transform:scale(1.25)"></div>
+<div class="kicker" style="position:absolute;left:60px;top:62px">${esc(s.kicker||'How to use')}</div>
+<div style="position:absolute;left:60px;top:105px;width:700px;font-size:56px;line-height:1.08;color:#6b2c45">${s.headline}</div>
+<div style="position:absolute;left:60px;top:320px;width:530px">${steps}</div>
+<div style="position:absolute;left:620px;top:300px;width:410px;height:540px;border-radius:205px 205px 26px 26px;overflow:hidden;border:8px solid #fff;box-shadow:0 14px 40px rgba(90,40,60,.22);background:#fff"><img src="${url(s.photo)}" style="width:100%;height:100%;object-fit:cover;object-position:${s.pos||'center'}"></div>
+<div style="position:absolute;left:620px;width:410px;top:865px;text-align:center"><div style="font-size:30px;line-height:1.2;margin-bottom:14px">${esc(s.name)}</div>${priceHtml(s).replace('class="pill"','class="pill" style="font-size:27px;padding:10px 24px"')}</div>
+${s.note ? `<div style="position:absolute;left:60px;right:60px;top:1100px;font-family:Montserrat,sans-serif;font-weight:600;font-size:21px;color:#8a5a6a;text-align:center">${esc(s.note)}</div>` : ''}
+<div style="position:absolute;left:0;right:0;bottom:0;height:130px;background:#e9b9c6;display:flex;align-items:center;justify-content:center"><div class="url">sweetysspa.com</div></div>`;
+}
+const L = { card, arch, split, slide, end, info };
 (async () => {
   fs.mkdirSync(outDir, { recursive: true });
   const b = await chromium.launch();
