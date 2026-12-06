@@ -1,0 +1,42 @@
+[
+ {
+  "out": "dec-ipl.png",
+  "layout": "split",
+  "bg": "marble",
+  "photo": "ipl0.jpg",
+  "kicker": "Beauty Gadgets",
+  "headline": "Smooth skin,<br><i>on your time.</i>",
+  "name": "Best Permanent IPL Laser Hair Removal - Painless Home Hair Remover",
+  "price": "$129.99 CAD",
+  "was": "$173.99"
+ },
+ {
+  "out": "dec-remedy.png",
+  "layout": "card",
+  "bg": "linen",
+  "photo": "salve.jpg",
+  "headline": "Old-fashioned care, made simple.",
+  "name": "Back Kitchen Remedy Salve",
+  "price": "$29.00 CAD \u00b7 60ml"
+ },
+ {
+  "out": "dec-petnest.png",
+  "layout": "arch",
+  "photo": "nest0.jpg",
+  "kicker": "Shop the Pet Space",
+  "headline": "Cozy corners<br><i>for the ones you love.</i>",
+  "name": "Closed Warm Plush Pet Cat Nest",
+  "price": "From $67.99 CAD",
+  "was": "$96.99",
+  "pos": "center 100%"
+ },
+ {
+  "out": "dec-bow.png",
+  "layout": "card",
+  "bg": "silk",
+  "photo": "bow1.jpg",
+  "headline": "Tie it all together.",
+  "name": "Chic Bow Charm Necklace",
+  "price": "$39.00 CAD"
+ }
+]
