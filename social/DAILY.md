@@ -7,8 +7,16 @@ Every day = 5 posts on Instagram, Facebook and TikTok:
 - 4:00 PM regular single-product post
 - 7:00 PM carousel
 Mix higher- and lower-priced items every day, and inside each carousel pair one higher-priced with one lower-priced item. Rotate categories, keep it aesthetic.
-UTC in PST (UTC-8): 16:00, 18:30, 21:00, 00:00(+1), 03:00(+1). From Mar 8 2027 (PDT, UTC-7) subtract one hour from those UTC times.
-Buffer free plan: max 10 scheduled posts per channel = 2 days. The run at 8:41 PM PT finds 5 queued, so it builds and adds the next full day (5 posts) after the last scheduled one.
+Times are Vancouver local. BC is on permanent UTC-7 since Mar 8 2026 (no more clock changes), so UTC = 15:00, 17:30, 20:00, 23:00, 02:00(+1). Always compute with zoneinfo America/Vancouver (check_queue.py does).
+Buffer free plan: max 10 scheduled posts per channel = 2 days.
+
+HARD RULE (Hunter, 2026-12-06): every day must have all 5 posts on every channel, without fail.
+Each run (8:41 PM main, 11:23 AM backup):
+a. `cd social/build && python3 check_queue.py` -> lists missing future slots for today + tomorrow, free room, errored posts.
+b. Fill every missing slot first (oldest first, right kind: carousel/regular/info), using backlog.json or new builds.
+c. If full_day_fits, add the next full day (5 posts) after last_scheduled. Never add a partial day beyond tomorrow.
+d. Re-run check_queue.py; it must exit 0. Re-create any errored post that has not gone out.
+e. If any slot cannot be filled (no fresh products, Buffer error, image host down), say so at the top of the summary and message the coordinator.
 
 Regular-slot backlog: social/build/backlog.json holds finished regular posts (img + text) that were never posted. Use them first for regular slots (remove each from the file when scheduled, commit). When empty, build new regular posts.
 
