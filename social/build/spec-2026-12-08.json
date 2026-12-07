@@ -1,0 +1,9 @@
+[
+ {"out":"c1-1.png","layout":"slide","bg":"marble","idx":1,"of":3,"photo":"../../../work/ph/koot3.jpg","kicker":"The warm cup edit","headline":"A whole winter<br>of warm cups.","name":"The Kootenay Sampler","price":"From $43.00 CAD"},
+ {"out":"c1-2.png","layout":"slide","bg":"marble","idx":2,"of":3,"photo":"../../../work/ph/choc1.jpg","pos":"center 40%","kicker":"The warm cup edit","headline":"Or one cozy<br>night in.","name":"Organic Elderberry Hot Chocolate- 250 grams","price":"From $25.00 CAD"},
+ {"out":"c1-3.png","layout":"end","bg":"marble","idx":3,"of":3,"headline":"Your Everyday Escaped. Delivered."},
+ {"out":"c2-1.png","layout":"slide","bg":"linen","idx":1,"of":3,"photo":"../../../work/ph/cit3.jpg","pos":"center 55%","kicker":"The cozy scent edit","headline":"Light the<br>evening up.","name":"Citrouille - Reusable Candle","price":"$34.00 CAD"},
+ {"out":"c2-2.png","layout":"slide","bg":"linen","idx":2,"of":3,"photo":"../../../work/ph/melt1.jpg","pos":"center 60%","kicker":"The cozy scent edit","headline":"No flame?<br>Melt one in.","name":"Soy Wax Melts - Citrouille","price":"$9.99 CAD"},
+ {"out":"c2-3.png","layout":"end","bg":"linen","idx":3,"of":3,"headline":"Small rituals. Softer evenings."},
+ {"out":"i1.png","layout":"info","photo":"../../../work/ph/soak2.jpg","pos":"center 40%","kicker":"How to use","headline":"Turn a bath into<br><i>a real reset.</i>","steps":["Pick the soak for what you need tonight: sore muscles, dry skin, deep rest or winter breathing.","Add ½ to 1 cup to a warm bath and let it dissolve.","Soak for 20 minutes or more. Breathe slowly and let the herbs and minerals do their work.","Repeat whenever your body asks for it."],"name":"Wildcrafted Relief Soaks","price":"From $26.00 CAD","note":"Small-batch soaks with wildcrafted herbs from the Kootenays, Epsom salts and Himalayan minerals."}
+]
