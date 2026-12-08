@@ -1,6 +1,7 @@
 // Build Sweetys Spa posts (1080x1350) from a JSON spec.
 // Usage: node social/build/build.js spec.json outdir
-// spec: [{out, layout:"card"|"arch"|"split", bg, photo, headline, kicker?, name, price, was?, note?}]
+// spec: [{out, layout:"card"|"arch"|"split"|"slide"|"explain"|"end"|"info", bg, photo, headline, kicker?, name, price, was?, note?, steps?, points?, body?, idx?, of?}]
+// Carousel (5 slides): slide (product) -> explain (what it does) -> explain (how to use, steps) -> explain (why buy, points) -> end.
 // Real logo file and real store photos are placed as-is (never regenerated).
 const { chromium } = require('playwright');
 const fs = require('fs'), path = require('path');
@@ -77,6 +78,29 @@ function end(s) {
 <div style="position:absolute;left:190px;right:190px;top:1010px;height:120px;background:#fffaf7;border-radius:999px;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 30px rgba(90,40,60,.18)"><div class="url" style="font-size:64px">sweetysspa.com</div></div>
 ${dots(s)}`;
 }
+// Carousel explanation slide (what it does / how to use / why buy): same bg as the other slides, logo corner,
+// headline, short text (body, points[] or steps[] numbered; max 4 items, ~90 chars each), real photo in an arch, name + price, URL.
+function explain(s) {
+  const items = s.steps || s.points || [];
+  const total = items.join('').length + (s.body||'').length;
+  const fs_ = total > 330 ? 28 : total > 250 ? 31 : 34;
+  const mark = (i) => s.steps
+    ? `<div style="flex:none;width:52px;height:52px;border-radius:50%;background:#e0789a;color:#fff;font-family:Montserrat,sans-serif;font-weight:800;font-size:25px;display:flex;align-items:center;justify-content:center">${i+1}</div>`
+    : `<div style="flex:none;width:20px;height:20px;border-radius:50%;background:#e0789a;margin-top:${fs_*0.35}px;box-shadow:0 0 0 6px rgba(224,120,154,.22)"></div>`;
+  const list = items.map((t,i)=>`<div style="display:flex;gap:20px;align-items:flex-start;margin-bottom:30px">${mark(i)}<div style="font-family:Montserrat,sans-serif;font-weight:600;font-size:${fs_}px;line-height:1.38;color:#4a2a35;padding-top:${s.steps?8:0}px">${esc(t)}</div></div>`).join('');
+  const body = s.body ? `<div style="font-family:Montserrat,sans-serif;font-weight:600;font-size:${fs_+2}px;line-height:1.45;color:#4a2a35;margin-bottom:30px">${esc(s.body)}</div>` : '';
+  return `${slideBg(s)}
+<div class="logo" style="position:absolute;left:50px;top:44px;width:220px;height:183px"><img src="${LOGO}" style="object-position:center 40%;transform:scale(1.25)"></div>
+<div class="kicker" style="position:absolute;right:60px;top:70px;text-align:right;text-shadow:0 0 12px #fff8f4">${esc(s.kicker)}</div>
+<div style="position:absolute;right:60px;top:112px;width:700px;text-align:right;font-style:italic;font-size:54px;line-height:1.1;color:#6b2c45;text-shadow:0 0 18px #fff8f4,0 0 8px #fff8f4">${s.headline}</div>
+<div style="position:absolute;left:50px;top:300px;width:600px;height:700px;background:rgba(255,250,248,.92);border-radius:28px;padding:44px 36px 14px 36px">${body}${list}</div>
+<div style="position:absolute;left:680px;top:300px;width:350px;height:520px;border-radius:175px 175px 26px 26px;overflow:hidden;border:8px solid #fff;box-shadow:0 14px 40px rgba(90,40,60,.22);background:#fff"><img src="${url(s.photo)}" style="width:100%;height:100%;object-fit:cover;object-position:${s.pos||'center'}"></div>
+<div style="position:absolute;left:680px;width:350px;top:845px;height:155px;background:rgba(255,250,248,.92);border-radius:24px;display:flex;flex-direction:column;align-items:center;justify-content:space-evenly;padding:8px 16px;text-align:center">
+<div style="font-size:${s.name.length>70?19:s.name.length>40?22:26}px;line-height:1.2">${esc(s.name)}</div>${priceHtml(s).replace('class="pill"','class="pill" style="font-size:26px;padding:8px 22px"')}</div>
+<div style="position:absolute;left:50px;right:50px;top:1030px;height:150px;display:flex;align-items:center;justify-content:center;text-align:center;font-style:italic;font-size:36px;line-height:1.2;color:#7a3550;text-shadow:0 0 14px #fff8f4">${esc(s.note||'')}</div>
+${dots(s)}
+<div style="position:absolute;left:0;right:0;bottom:0;height:120px;background:rgba(107,44,69,.94);display:flex;align-items:center;justify-content:center"><div class="url" style="color:#fff">sweetysspa.com</div></div>`;
+}
 // Informational post: headline, numbered steps, product photo, name + price, logo, URL.
 function info(s) {
   const steps = s.steps.map((t,i)=>`<div style="display:flex;gap:22px;align-items:flex-start;margin-bottom:40px"><div style="flex:none;width:58px;height:58px;border-radius:50%;background:#e0789a;color:#fff;font-family:Montserrat,sans-serif;font-weight:800;font-size:28px;display:flex;align-items:center;justify-content:center">${i+1}</div><div style="font-family:Montserrat,sans-serif;font-weight:600;font-size:29px;line-height:1.4;color:#4a2a35;padding-top:6px">${esc(t)}</div></div>`).join('');
@@ -90,7 +114,7 @@ function info(s) {
 ${s.note ? `<div style="position:absolute;left:60px;right:60px;top:1100px;font-family:Montserrat,sans-serif;font-weight:600;font-size:21px;color:#8a5a6a;text-align:center">${esc(s.note)}</div>` : ''}
 <div style="position:absolute;left:0;right:0;bottom:0;height:130px;background:#e9b9c6;display:flex;align-items:center;justify-content:center"><div class="url">sweetysspa.com</div></div>`;
 }
-const L = { card, arch, split, slide, end, info };
+const L = { card, arch, split, slide, explain, end, info };
 (async () => {
   fs.mkdirSync(outDir, { recursive: true });
   const b = await chromium.launch();

@@ -1,5 +1,5 @@
 """Schedule posts to Buffer (Instagram, Facebook, TikTok).
-Usage: python3 schedule.py plan.json   plan: [{dueAt (UTC ISO), img (public URL) or imgs (list, carousel), text}]
+Usage: python3 schedule.py plan.json   plan: [{dueAt (UTC ISO), img (public URL) or imgs (list of 5 URLs, carousel), text}]
 Auth is injected by the environment's proxy for api.buffer.com."""
 import json, sys, urllib.request
 CH = {'instagram': '6af6bcdd62b70b94b016f971', 'facebook': '6af6bd2362b70b94b016fb65', 'tiktok': '6af6bdaf62b70b94b016ff3a'}

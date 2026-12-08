@@ -7,7 +7,10 @@ from zoneinfo import ZoneInfo
 from schedule import gql, CH
 ORG = '6af6bc361d62d3f5b4d4b97e'
 PT = ZoneInfo('America/Vancouver')
-SLOTS = [(8, 0, 'carousel'), (10, 30, 'regular'), (13, 0, 'info'), (16, 0, 'regular'), (19, 0, 'carousel')]
+# Mix from 2026-12-10 (Hunter 2026-12-07): 4 explainer carousels + 1 single. Dec 9 and earlier used carousel/regular/info/regular/carousel.
+SLOTS = [(8, 0, 'carousel'), (10, 30, 'carousel'), (13, 0, 'carousel (how-to focus)'), (16, 0, 'single'), (19, 0, 'carousel')]
+OLD_KINDS = ['carousel (2 products)', 'regular', 'info', 'regular', 'carousel (2 products)']  # days before NEW_MIX_FROM
+NEW_MIX_FROM = dt.date(2026, 12, 10)
 LIMIT = 10
 def posts(status):
     q = 'query { posts(input:{organizationId:"%s", filter:{status:[%s]}}, first:100){ edges { node { id dueAt channelId text } } } }' % (ORG, status)
@@ -23,7 +26,8 @@ if __name__ == '__main__':
     missing = []
     for d in range(ahead + 1):
         day = today + dt.timedelta(days=d)
-        for h, m, kind in SLOTS:
+        for k, (h, m, kind) in enumerate(SLOTS):
+            if day < NEW_MIX_FROM: kind = OLD_KINDS[k]
             u = slot_utc(day, h, m)
             if u <= now: continue
             gone = [n for n, c in CH.items() if (u, c) not in have]
