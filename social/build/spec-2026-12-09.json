@@ -1,0 +1,83 @@
+[
+ {
+  "out": "c1-1.png",
+  "layout": "slide",
+  "bg": "silk",
+  "idx": 1,
+  "of": 3,
+  "photo": "../../../work/ph/hydro1.jpg",
+  "kicker": "The hydration edit",
+  "headline": "Upgrade every<br>sip you take.",
+  "name": "Hydrogen Water Bottle Generator – Electric Rechargeable Antioxidant Hydrogen-Rich Water Maker | 500ml Borosilicate Glass",
+  "price": "From $60.99 CAD"
+ },
+ {
+  "out": "c1-2.png",
+  "layout": "slide",
+  "bg": "silk",
+  "idx": 2,
+  "of": 3,
+  "photo": "../../../work/ph/therm3.jpg",
+  "kicker": "The hydration edit",
+  "headline": "Keep your tea<br>warm all day.",
+  "name": "Insulated Thermos Cup with Tea Strainer – 304 Stainless Steel Vacuum Flask | 350ml & 500ml",
+  "price": "From $26.99 CAD"
+ },
+ {
+  "out": "c1-3.png",
+  "layout": "end",
+  "bg": "silk",
+  "idx": 3,
+  "of": 3,
+  "headline": "Small habits. Big difference."
+ },
+ {
+  "out": "c2-1.png",
+  "layout": "slide",
+  "bg": "cozy",
+  "idx": 1,
+  "of": 3,
+  "photo": "../../../work/ph/nest3.jpg",
+  "kicker": "The cozy pet edit",
+  "headline": "A warm den<br>for winter naps.",
+  "name": "Winter Warm Thickened House Semi-closed Cat Nest",
+  "price": "From $65.99 CAD"
+ },
+ {
+  "out": "c2-2.png",
+  "layout": "slide",
+  "bg": "cozy",
+  "idx": 2,
+  "of": 3,
+  "photo": "../../../work/ph/sweat0.jpg",
+  "pos": "center 40%",
+  "kicker": "The cozy pet edit",
+  "headline": "And a sweater<br>for the walk.",
+  "name": "Christmas Maple Snowflake Turtleneck Knitted Sweater Pet Clothes",
+  "price": "From $10.99 CAD"
+ },
+ {
+  "out": "c2-3.png",
+  "layout": "end",
+  "bg": "cozy",
+  "idx": 3,
+  "of": 3,
+  "headline": "Cozy season, for every member of the family."
+ },
+ {
+  "out": "i1.png",
+  "layout": "info",
+  "photo": "../../../work/ph/chaga0.jpg",
+  "kicker": "How to brew",
+  "headline": "Make a cup that<br><i>warms you through.</i>",
+  "steps": [
+   "Add 1 to 2 tablespoons of the blend to a small pot with about 4 cups of water.",
+   "Bring it to a gentle simmer for 15 to 20 minutes. Chunky wild herbs love a slow brew.",
+   "Strain into your favourite mug and add honey or a splash of milk if you like.",
+   "Sip it slowly, phone down. Let it be the calm part of your day."
+  ],
+  "name": "Warm Earth Chaga Turmeric Tea",
+  "price": "From $42.00 CAD",
+  "note": "Wild chaga, wild birchbark, rosehips and organic turmeric chunks. Flavour profile: calm, open brightness."
+ }
+]
