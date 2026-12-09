@@ -1,0 +1,314 @@
+[
+ {
+  "out": "dec10-e1-1.png",
+  "layout": "slide",
+  "bg": "marble",
+  "idx": 1,
+  "of": 5,
+  "photo": "/tmp/p/ph/scalp0.jpg",
+  "kicker": "Scalp care edit",
+  "headline": "Healthy hair<br>starts at the root.",
+  "name": "Electric Scalp Massager & Hair Oil Applicator Brush",
+  "price": "$50.99 CAD",
+  "was": "$84.99"
+ },
+ {
+  "out": "dec10-e1-2.png",
+  "layout": "explain",
+  "bg": "marble",
+  "idx": 2,
+  "of": 5,
+  "photo": "/tmp/p/ph/scalp1.jpg",
+  "kicker": "What it does",
+  "headline": "Massage and oil,<br>in one.",
+  "body": "A 2-in-1 electric scalp massager with a precision applicator that delivers oils and serums straight to your roots.",
+  "points": [
+   "Soothes the scalp and stimulates circulation.",
+   "Built-in measuring scale for accurate dosing.",
+   "USB rechargeable, no batteries needed."
+  ],
+  "name": "Electric Scalp Massager & Hair Oil Applicator Brush",
+  "price": "$50.99 CAD",
+  "note": "A spa ritual for your scalp."
+ },
+ {
+  "out": "dec10-e1-3.png",
+  "layout": "explain",
+  "bg": "marble",
+  "idx": 3,
+  "of": 5,
+  "photo": "/tmp/p/ph/scalp1.jpg",
+  "kicker": "How to use",
+  "headline": "Four easy<br>steps.",
+  "steps": [
+   "Charge it with the USB cable.",
+   "Fill the bottle with your hair oil or serum, using the scale.",
+   "Part your hair and glide the tips over your scalp to release oil at the roots.",
+   "Massage for a few minutes, then style or wash as usual."
+  ],
+  "name": "Electric Scalp Massager & Hair Oil Applicator Brush",
+  "price": "$50.99 CAD",
+  "note": "No more oily fingers.",
+  "pos": "center 85%"
+ },
+ {
+  "out": "dec10-e1-4.png",
+  "layout": "explain",
+  "bg": "marble",
+  "idx": 4,
+  "of": 5,
+  "photo": "/tmp/p/ph/scalp0.jpg",
+  "pos": "center 70%",
+  "kicker": "Why it's worth it",
+  "headline": "Less waste,<br>more results.",
+  "points": [
+   "Oil goes to the roots, not your hands or pillow.",
+   "Compact and light enough for travel.",
+   "Sale price $50.99 CAD, down from $84.99, with an essence sample included."
+  ],
+  "name": "Electric Scalp Massager & Hair Oil Applicator Brush",
+  "price": "$50.99 CAD",
+  "note": "Five minutes a day you'll look forward to."
+ },
+ {
+  "out": "dec10-e1-5.png",
+  "layout": "end",
+  "bg": "marble",
+  "idx": 5,
+  "of": 5,
+  "headline": "Your Everyday Escaped. Delivered."
+ },
+ {
+  "out": "dec10-e2-1.png",
+  "layout": "slide",
+  "bg": "linen",
+  "idx": 1,
+  "of": 5,
+  "photo": "/tmp/p/ph/pet0.jpg",
+  "kicker": "Pet space",
+  "headline": "Fresh water,<br>always flowing.",
+  "name": "Pet Water Dispenser & Water Filter with a Fountain",
+  "price": "$32.99 CAD",
+  "was": "$49.99"
+ },
+ {
+  "out": "dec10-e2-2.png",
+  "layout": "explain",
+  "bg": "linen",
+  "idx": 2,
+  "of": 5,
+  "photo": "/tmp/p/ph/pet4.jpg",
+  "kicker": "What it does",
+  "headline": "A little spa<br>for their water.",
+  "body": "A pet water dispenser with a live filter and fountain that keeps water fresh, moving and aerated.",
+  "points": [
+   "The filter removes impurities.",
+   "Flowing water encourages pets to drink more.",
+   "Compact 16 x 11.5 x 12.5 cm, in blue or green."
+  ],
+  "name": "Pet Water Dispenser & Water Filter with a Fountain",
+  "price": "$32.99 CAD",
+  "note": "Happy pets stay hydrated."
+ },
+ {
+  "out": "dec10-e2-3.png",
+  "layout": "explain",
+  "bg": "linen",
+  "idx": 3,
+  "of": 5,
+  "photo": "/tmp/p/ph/pet9.jpg",
+  "kicker": "How to use",
+  "headline": "Set up in<br>a minute.",
+  "steps": [
+   "Rinse the tank and fill it with fresh water.",
+   "Place it on a flat spot your pet already visits.",
+   "Switch it on and let the fountain start flowing.",
+   "Top up and rinse it regularly to keep the water fresh."
+  ],
+  "name": "Pet Water Dispenser & Water Filter with a Fountain",
+  "price": "$32.99 CAD",
+  "note": "Cats love moving water."
+ },
+ {
+  "out": "dec10-e2-4.png",
+  "layout": "explain",
+  "bg": "linen",
+  "idx": 4,
+  "of": 5,
+  "photo": "/tmp/p/ph/pet0.jpg",
+  "pos": "center 70%",
+  "kicker": "Why you'll love it",
+  "headline": "Small upgrade,<br>big difference.",
+  "points": [
+   "No more stale bowls sitting out all day.",
+   "Clean, modern look that suits your home.",
+   "Sale price $32.99 CAD, down from $49.99."
+  ],
+  "name": "Pet Water Dispenser & Water Filter with a Fountain",
+  "price": "$32.99 CAD",
+  "note": "Care for them like they care for you."
+ },
+ {
+  "out": "dec10-e2-5.png",
+  "layout": "end",
+  "bg": "linen",
+  "idx": 5,
+  "of": 5,
+  "headline": "Your Everyday Escaped. Delivered."
+ },
+ {
+  "out": "dec10-e3-1.png",
+  "layout": "slide",
+  "bg": "cozy",
+  "idx": 1,
+  "of": 5,
+  "photo": "/tmp/p/ph/rose0.jpg",
+  "kicker": "Sips of serenity",
+  "headline": "Make your own<br>winter syrup.",
+  "name": "Wild Rosehip Syrup Kit",
+  "price": "From $18.00 CAD"
+ },
+ {
+  "out": "dec10-e3-2.png",
+  "layout": "explain",
+  "bg": "cozy",
+  "idx": 2,
+  "of": 5,
+  "photo": "/tmp/p/ph/rose2.jpg",
+  "kicker": "What it is",
+  "headline": "Wild rosehips,<br>ready to brew.",
+  "body": "A 150g kit of wild-crafted dried rosehips with organic lemon peel and organic ginger.",
+  "points": [
+   "Makes about 4 cups of rich syrup.",
+   "Rosehips are known for their vitamin C.",
+   "Ethically foraged, with an easy usage guide."
+  ],
+  "name": "Wild Rosehip Syrup Kit",
+  "price": "From $18.00 CAD",
+  "note": "Straight from the wild to your kitchen."
+ },
+ {
+  "out": "dec10-e3-3.png",
+  "layout": "explain",
+  "bg": "cozy",
+  "idx": 3,
+  "of": 5,
+  "photo": "/tmp/p/ph/rose1.jpg",
+  "kicker": "How to use",
+  "headline": "Four simple<br>steps.",
+  "steps": [
+   "Simmer the rosehips, lemon peel and ginger in water.",
+   "Strain through a fine cloth to catch the tiny hairs.",
+   "Stir in honey or sugar while it's still warm.",
+   "Bottle it, refrigerate, and follow the included guide."
+  ],
+  "name": "Wild Rosehip Syrup Kit",
+  "price": "From $18.00 CAD",
+  "note": "Save this for your next cozy weekend."
+ },
+ {
+  "out": "dec10-e3-4.png",
+  "layout": "explain",
+  "bg": "cozy",
+  "idx": 4,
+  "of": 5,
+  "photo": "/tmp/p/ph/rose0.jpg",
+  "pos": "center 60%",
+  "kicker": "Why it's worth it",
+  "headline": "Slow, simple,<br>homemade.",
+  "points": [
+   "One kit makes about 4 cups for $18.00.",
+   "A thoughtful, handmade gift for the season.",
+   "Get a 3 pack for $50.00 and share it."
+  ],
+  "name": "Wild Rosehip Syrup Kit",
+  "price": "From $18.00 CAD",
+  "note": "The best rituals are the ones you make yourself."
+ },
+ {
+  "out": "dec10-e3-5.png",
+  "layout": "end",
+  "bg": "cozy",
+  "idx": 5,
+  "of": 5,
+  "headline": "Your Everyday Escaped. Delivered."
+ },
+ {
+  "out": "dec10-e4-1.png",
+  "layout": "slide",
+  "bg": "silk",
+  "idx": 1,
+  "of": 5,
+  "photo": "/tmp/p/ph/bath2.jpg",
+  "kicker": "Bath rituals",
+  "headline": "Spa-smooth,<br>every shower.",
+  "name": "Electric Bath Brush Silicone Back Scrubber USB Rechargeable 2 Speeds Rotating Shower Brush Spa Waterproof Body Cleaning Brush",
+  "price": "$62.99 CAD",
+  "was": "$89.99"
+ },
+ {
+  "out": "dec10-e4-2.png",
+  "layout": "explain",
+  "bg": "silk",
+  "idx": 2,
+  "of": 5,
+  "photo": "/tmp/p/ph/bath5.jpg",
+  "kicker": "What it does",
+  "headline": "Reach every<br>spot, easily.",
+  "body": "A long-handled, waterproof rotating bath brush that cleans, exfoliates and massages.",
+  "points": [
+   "Reaches your back without help.",
+   "2 speeds, USB rechargeable.",
+   "4 brush heads: silicone, soft, cuticle and bath flower."
+  ],
+  "name": "Electric Bath Brush Silicone Back Scrubber USB Rechargeable 2 Speeds Rotating Shower Brush Spa Waterproof Body Cleaning Brush",
+  "price": "$62.99 CAD",
+  "note": "Your shower, upgraded.",
+  "pos": "70% center"
+ },
+ {
+  "out": "dec10-e4-3.png",
+  "layout": "explain",
+  "bg": "silk",
+  "idx": 3,
+  "of": 5,
+  "photo": "/tmp/p/ph/bath6.jpg",
+  "kicker": "How to use",
+  "headline": "Four easy<br>steps.",
+  "steps": [
+   "Click on the brush head you want.",
+   "Press to release your shower gel.",
+   "Switch it on, choose a speed and glide over your body.",
+   "Rinse the head and recharge with USB."
+  ],
+  "name": "Electric Bath Brush Silicone Back Scrubber USB Rechargeable 2 Speeds Rotating Shower Brush Spa Waterproof Body Cleaning Brush",
+  "price": "$62.99 CAD",
+  "note": "Let the brush do the work."
+ },
+ {
+  "out": "dec10-e4-4.png",
+  "layout": "explain",
+  "bg": "silk",
+  "idx": 4,
+  "of": 5,
+  "photo": "/tmp/p/ph/bath4.jpg",
+  "kicker": "Why you'll love it",
+  "headline": "Four tools<br>in one.",
+  "points": [
+   "Body scrub, back reach, foam and foot care in one brush.",
+   "Waterproof, so it lives right in your shower.",
+   "Sale price $62.99 CAD, down from $89.99."
+  ],
+  "name": "Electric Bath Brush Silicone Back Scrubber USB Rechargeable 2 Speeds Rotating Shower Brush Spa Waterproof Body Cleaning Brush",
+  "price": "$62.99 CAD",
+  "note": "Make self-care the easy part of your day."
+ },
+ {
+  "out": "dec10-e4-5.png",
+  "layout": "end",
+  "bg": "silk",
+  "idx": 5,
+  "of": 5,
+  "headline": "Your Everyday Escaped. Delivered."
+ }
+]
