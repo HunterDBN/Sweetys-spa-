@@ -1,0 +1,320 @@
+[
+ {
+  "out": "dec11-e1-1.png",
+  "layout": "slide",
+  "bg": "linen",
+  "idx": 1,
+  "of": 5,
+  "photo": "/tmp/p/ph/tal1.jpg",
+  "kicker": "Balms that care",
+  "headline": "Stock up on<br>simple skincare.",
+  "name": "Tallow Balm Stacks",
+  "price": "From $53.00 CAD"
+ },
+ {
+  "out": "dec11-e1-2.png",
+  "layout": "explain",
+  "bg": "linen",
+  "idx": 2,
+  "of": 5,
+  "photo": "/tmp/p/ph/tal2.jpg",
+  "kicker": "What it does",
+  "headline": "Pure tallow,<br>nothing else.",
+  "body": "Grass-fed tallow balm, sold in stacks of 5, with nothing added but your choice of essential oil.",
+  "points": [
+   "Packed with vitamins A, D, E, K and fatty acids.",
+   "Absorbs deeply and gently, even on sensitive skin.",
+   "No emulsifiers, water or fillers."
+  ],
+  "name": "Tallow Balm Stacks",
+  "price": "From $53.00 CAD",
+  "note": "Skincare the old-fashioned way."
+ },
+ {
+  "out": "dec11-e1-3.png",
+  "layout": "explain",
+  "bg": "linen",
+  "idx": 3,
+  "of": 5,
+  "photo": "/tmp/p/ph/tal1.jpg",
+  "pos": "40% center",
+  "kicker": "How to use",
+  "headline": "Four easy<br>steps.",
+  "steps": [
+   "Pick your scent, or go unscented for sensitive skin.",
+   "Warm a small amount between your fingertips.",
+   "Press it into clean skin on face, hands or body.",
+   "Calming scents at night, uplifting ones by day."
+  ],
+  "name": "Tallow Balm Stacks",
+  "price": "From $53.00 CAD",
+  "note": "A little goes a long way."
+ },
+ {
+  "out": "dec11-e1-4.png",
+  "layout": "explain",
+  "bg": "linen",
+  "idx": 4,
+  "of": 5,
+  "photo": "/tmp/p/ph/tal2.jpg",
+  "pos": "65% center",
+  "kicker": "Why it's worth it",
+  "headline": "Five tins,<br>one smart buy.",
+  "points": [
+   "Stacks of 5 for the best savings on tallow balm.",
+   "Sourced from regenerative farms in British Columbia.",
+   "13 scents, from Lavender to Rose Absolute and Neroli."
+  ],
+  "name": "Tallow Balm Stacks",
+  "price": "From $53.00 CAD",
+  "note": "One for every room, bag and friend."
+ },
+ {
+  "out": "dec11-e1-5.png",
+  "layout": "end",
+  "bg": "linen",
+  "idx": 5,
+  "of": 5,
+  "headline": "Your Everyday Escaped. Delivered."
+ },
+ {
+  "out": "dec11-e2-1.png",
+  "layout": "slide",
+  "bg": "cozy",
+  "idx": 1,
+  "of": 5,
+  "photo": "/tmp/p/ph/pb4.jpg",
+  "kicker": "Pet Space",
+  "headline": "Bath time,<br>made easy.",
+  "name": "Electric Automatic Foaming Pet Bath Brush with Soap Dispenser",
+  "price": "$65.99 CAD",
+  "was": "$93.99",
+  "pos": "center 100%"
+ },
+ {
+  "out": "dec11-e2-2.png",
+  "layout": "explain",
+  "bg": "cozy",
+  "idx": 2,
+  "of": 5,
+  "photo": "/tmp/p/ph/pb9.jpg",
+  "kicker": "What it does",
+  "headline": "Foam and massage,<br>in one.",
+  "body": "A wireless bath brush that foams your pet's shampoo for you and massages as it cleans.",
+  "points": [
+   "Lifts dirt, dead skin and loose fur.",
+   "Soft silicone heads, gentle on skin.",
+   "Suits dogs and cats of all sizes and fur types."
+  ],
+  "name": "Electric Automatic Foaming Pet Bath Brush with Soap Dispenser",
+  "price": "$65.99 CAD",
+  "note": "Clean pet, calm pet."
+ },
+ {
+  "out": "dec11-e2-3.png",
+  "layout": "explain",
+  "bg": "cozy",
+  "idx": 3,
+  "of": 5,
+  "photo": "/tmp/p/ph/pb8.jpg",
+  "kicker": "How to use",
+  "headline": "Four easy<br>steps.",
+  "steps": [
+   "Charge it with the included cable.",
+   "Fill the built-in dispenser with your pet's shampoo.",
+   "Press the button for automatic foam.",
+   "Brush through wet fur, then rinse well."
+  ],
+  "name": "Electric Automatic Foaming Pet Bath Brush with Soap Dispenser",
+  "price": "$65.99 CAD",
+  "note": "No more juggling shampoo bottles."
+ },
+ {
+  "out": "dec11-e2-4.png",
+  "layout": "explain",
+  "bg": "cozy",
+  "idx": 4,
+  "of": 5,
+  "photo": "/tmp/p/ph/pb2.jpg",
+  "pos": "40% center",
+  "kicker": "Why you'll love it",
+  "headline": "Less mess,<br>more bonding.",
+  "points": [
+   "Turns bath time into a soothing massage.",
+   "Heat-resistant silicone that cleans and dries fast.",
+   "Sale price $65.99 CAD, down from $93.99."
+  ],
+  "name": "Electric Automatic Foaming Pet Bath Brush with Soap Dispenser",
+  "price": "$65.99 CAD",
+  "note": "A sweet gift for any pet lover."
+ },
+ {
+  "out": "dec11-e2-5.png",
+  "layout": "end",
+  "bg": "cozy",
+  "idx": 5,
+  "of": 5,
+  "headline": "Your Everyday Escaped. Delivered."
+ },
+ {
+  "out": "dec11-e3-1.png",
+  "layout": "slide",
+  "idx": 1,
+  "of": 5,
+  "photo": "/tmp/p/ph/tea4.jpg",
+  "kicker": "Sips of serenity",
+  "headline": "Winter in<br>a warm cup.",
+  "name": "Elderberry Rosehip Tea",
+  "price": "From $15.00 CAD"
+ },
+ {
+  "out": "dec11-e3-2.png",
+  "layout": "explain",
+  "idx": 2,
+  "of": 5,
+  "photo": "/tmp/p/ph/tea2.png",
+  "kicker": "What it is",
+  "headline": "Foraged in<br>BC forests.",
+  "body": "A handcrafted herbal infusion of wild-harvested elderberries, organic rosehips and organic cloves.",
+  "points": [
+   "Deep fruity elderberry with bright rosehip.",
+   "Warm, spicy finish from whole cloves.",
+   "No additives, artificial flavours or GMOs."
+  ],
+  "name": "Elderberry Rosehip Tea",
+  "price": "From $15.00 CAD",
+  "note": "Three ingredients, all real."
+ },
+ {
+  "out": "dec11-e3-3.png",
+  "layout": "explain",
+  "idx": 3,
+  "of": 5,
+  "photo": "/tmp/p/ph/tea4.jpg",
+  "pos": "55% center",
+  "kicker": "How to brew",
+  "headline": "Three ways<br>to enjoy it.",
+  "steps": [
+   "Hot: steep 1 sachet (30g) in 24oz boiling water.",
+   "Let it steep 10 to 15 minutes, then strain.",
+   "Iced: double-brew a concentrate and pour over ice.",
+   "Syrup: simmer with honey or maple, cool, then store."
+  ],
+  "name": "Elderberry Rosehip Tea",
+  "price": "From $15.00 CAD",
+  "note": "Save this for your next cozy night in."
+ },
+ {
+  "out": "dec11-e3-4.png",
+  "layout": "explain",
+  "idx": 4,
+  "of": 5,
+  "photo": "/tmp/p/ph/tea0.jpg",
+  "kicker": "Why it's worth it",
+  "headline": "A ritual,<br>not a teabag.",
+  "points": [
+   "One 30g sachet makes 24oz of strong tea.",
+   "Elderberries hand-foraged at peak ripeness.",
+   "Stock up in 3 or 6 packs for gifting."
+  ],
+  "name": "Elderberry Rosehip Tea",
+  "price": "From $15.00 CAD",
+  "note": "Slow down. Pour a cup."
+ },
+ {
+  "out": "dec11-e3-5.png",
+  "layout": "end",
+  "idx": 5,
+  "of": 5,
+  "headline": "Your Everyday Escaped. Delivered."
+ },
+ {
+  "out": "dec11-s1.png",
+  "layout": "card",
+  "bg": "marble",
+  "photo": "/tmp/p/ph/hl2.jpg",
+  "headline": "Lock in the love.",
+  "name": "Heart Lock Charm Necklace",
+  "price": "$39.00 CAD"
+ },
+ {
+  "out": "dec11-e4-1.png",
+  "layout": "slide",
+  "bg": "silk",
+  "idx": 1,
+  "of": 5,
+  "photo": "/tmp/p/ph/fl5.jpg",
+  "kicker": "Bath rituals",
+  "headline": "Floss smarter,<br>not harder.",
+  "name": "Cordless Dental Electric Flosser High Speed water Spray Oral Irrigator",
+  "price": "$56.99 CAD",
+  "was": "$80.99",
+  "pos": "center 30%"
+ },
+ {
+  "out": "dec11-e4-2.png",
+  "layout": "explain",
+  "bg": "silk",
+  "idx": 2,
+  "of": 5,
+  "photo": "/tmp/p/ph/fl1.jpg",
+  "pos": "30% center",
+  "kicker": "What it does",
+  "headline": "Water jets,<br>not string.",
+  "body": "A cordless water flosser that uses targeted jets to flush out plaque and food bits brushing can miss.",
+  "points": [
+   "Gently massages the gums as it cleans.",
+   "Great with braces, implants or sensitive gums.",
+   "Comes with 4 nozzles and a USB cable."
+  ],
+  "name": "Cordless Dental Electric Flosser High Speed water Spray Oral Irrigator",
+  "price": "$56.99 CAD",
+  "note": "Fresher breath, brighter smile."
+ },
+ {
+  "out": "dec11-e4-3.png",
+  "layout": "explain",
+  "bg": "silk",
+  "idx": 3,
+  "of": 5,
+  "photo": "/tmp/p/ph/fl0.jpg",
+  "kicker": "How to use",
+  "headline": "Four easy<br>steps.",
+  "steps": [
+   "Charge it with the USB cable.",
+   "Fill the tank with water and click in a nozzle.",
+   "Lean over the sink and aim along the gumline.",
+   "Pause between teeth, then empty and dry the tank."
+  ],
+  "name": "Cordless Dental Electric Flosser High Speed water Spray Oral Irrigator",
+  "price": "$56.99 CAD",
+  "note": "Two minutes, every night."
+ },
+ {
+  "out": "dec11-e4-4.png",
+  "layout": "explain",
+  "bg": "silk",
+  "idx": 4,
+  "of": 5,
+  "photo": "/tmp/p/ph/fl5.jpg",
+  "pos": "65% center",
+  "kicker": "Why it's worth it",
+  "headline": "Your smile,<br>upgraded.",
+  "points": [
+   "Cordless and compact, made for home or travel.",
+   "Pick white, pink or light green.",
+   "Sale price $56.99 CAD, down from $80.99."
+  ],
+  "name": "Cordless Dental Electric Flosser High Speed water Spray Oral Irrigator",
+  "price": "$56.99 CAD",
+  "note": "Small habit, big confidence."
+ },
+ {
+  "out": "dec11-e4-5.png",
+  "layout": "end",
+  "bg": "silk",
+  "idx": 5,
+  "of": 5,
+  "headline": "Your Everyday Escaped. Delivered."
+ }
+]
