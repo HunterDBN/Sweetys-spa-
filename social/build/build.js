@@ -27,7 +27,7 @@ const css = `*{margin:0;box-sizing:border-box}body{width:1080px;height:1350px;ov
 function card(s) {
   return `<div class="bg" style="background-image:url(${url(bgPath(s.bg))})"></div>
 <div class="logo" style="position:absolute;left:390px;top:36px;width:300px;height:250px"><img src="${LOGO}" style="object-position:center 40%;transform:scale(1.25)"></div>
-<div style="position:absolute;top:300px;width:100%;text-align:center;font-style:italic;font-size:52px;color:#7a3550;text-shadow:0 0 18px #fff8f4,0 0 8px #fff8f4">${esc(s.headline)}</div>
+<div style="position:absolute;top:300px;width:100%;text-align:center;font-style:italic;font-size:52px;color:#7a3550;text-shadow:0 0 18px #fff8f4,0 0 8px #fff8f4"><span class="chl">${esc(s.headline)}</span></div>
 <div style="position:absolute;left:230px;top:390px;width:620px;height:560px;border-radius:30px;border:8px solid #fff;overflow:hidden;background:#fff;box-shadow:0 14px 40px rgba(90,40,60,.22)"><img src="${url(s.photo)}" style="width:100%;height:100%;object-fit:cover;object-position:${s.pos||'center'}"></div>
 <div style="position:absolute;left:70px;right:70px;top:985px;bottom:40px;background:rgba(255,250,248,.9);border-radius:30px;display:flex;flex-direction:column;align-items:center;justify-content:space-evenly;padding:16px 40px;text-align:center">
 ${s.kicker ? `<div class="kicker">${esc(s.kicker)}</div>` : ''}<div style="font-size:${nameSize(s.name)}px;line-height:1.2">${esc(s.name)}</div>${priceHtml(s)}<div class="url">sweetysspa.com</div></div>`;
@@ -129,7 +129,7 @@ function xmas(s, html){
   const panel = s.layout === 'end' ? '<div style="position:absolute;left:110px;right:110px;top:200px;height:990px;background:rgba(255,250,247,.9);border-radius:44px;box-shadow:0 18px 50px rgba(90,30,40,.25)"></div>' : '';
   return html.slice(0,i) + snow() + panel + html.slice(i);
 }
-const XCSS = `.pill.xp{position:relative;background:#c8102e;box-shadow:0 6px 18px rgba(150,22,42,.35)}.save{display:inline-block;margin-left:14px;vertical-align:middle;background:#d4a843;color:#fff;font-family:Montserrat,sans-serif;font-weight:800;font-size:24px;letter-spacing:1px;padding:8px 18px;border-radius:12px;text-transform:uppercase}.kicker{color:#a3162d}.hl,.xk{width:auto!important;max-width:720px;background:rgba(255,250,247,.9);padding:12px 26px;border-radius:22px;text-shadow:none!important}.hl{margin-top:22px}.ntx{background:rgba(255,250,247,.9);padding:10px 28px;border-radius:20px;text-shadow:none}`;
+const XCSS = `.pill.xp{position:relative;background:#c8102e;box-shadow:0 6px 18px rgba(150,22,42,.35)}.save{display:inline-block;margin-left:14px;vertical-align:middle;background:#d4a843;color:#fff;font-family:Montserrat,sans-serif;font-weight:800;font-size:24px;letter-spacing:1px;padding:8px 18px;border-radius:12px;text-transform:uppercase}.kicker{color:#a3162d}.hl,.xk{width:auto!important;max-width:720px;background:rgba(255,250,247,.9);padding:12px 26px;border-radius:22px;text-shadow:none!important}.hl{margin-top:22px}.pill.xp{margin-top:12px}.chl{background:rgba(255,250,247,.9);padding:6px 30px;border-radius:22px}.ntx{background:rgba(255,250,247,.9);padding:10px 28px;border-radius:20px;text-shadow:none}`;
 (async () => {
   fs.mkdirSync(outDir, { recursive: true });
   const b = await chromium.launch();
