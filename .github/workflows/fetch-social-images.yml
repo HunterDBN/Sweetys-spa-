@@ -1,7 +1,7 @@
 name: Fetch social images
 on:
   push:
-    branches: [claude/project-thread-71ovwj, claude/project-thread-b2aiiz]
+    branches: [claude/project-thread-71ovwj, claude/project-thread-b2aiiz, claude/project-thread-v4mr68]
     paths: [social/urls.txt]
 permissions:
   contents: write
