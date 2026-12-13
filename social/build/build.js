@@ -61,8 +61,8 @@ function slideBg(s){ return s.bg ? `<div class="bg" style="background-image:url(
 function slide(s) {
   return `${slideBg(s)}
 <div class="logo" style="position:absolute;left:50px;top:44px;width:250px;height:208px"><img src="${LOGO}" style="object-position:center 40%;transform:scale(1.25)"></div>
-${s.kicker ? `<div class="kicker" style="position:absolute;right:60px;top:70px;text-align:right;text-shadow:0 0 12px #fff8f4">${esc(s.kicker)}</div>` : ''}
-${s.headline ? `<div style="position:absolute;right:60px;top:115px;width:640px;text-align:right;font-style:italic;font-size:50px;line-height:1.1;color:#6b2c45;text-shadow:0 0 18px #fff8f4,0 0 8px #fff8f4">${s.headline}</div>` : ''}
+${s.kicker ? `<div class="kicker xk" style="position:absolute;right:60px;top:70px;text-align:right;text-shadow:0 0 12px #fff8f4">${esc(s.kicker)}</div>` : ''}
+${s.headline ? `<div class="hl" style="position:absolute;right:60px;top:115px;width:640px;text-align:right;font-style:italic;font-size:50px;line-height:1.1;color:#6b2c45;text-shadow:0 0 18px #fff8f4,0 0 8px #fff8f4">${s.headline}</div>` : ''}
 <div style="position:absolute;left:160px;top:290px;width:760px;height:640px;border-radius:30px;border:9px solid #fff;overflow:hidden;background:#fff;box-shadow:0 16px 44px rgba(90,40,60,.25)"><img src="${url(s.photo)}" style="width:100%;height:100%;object-fit:cover;object-position:${s.pos||'center'}"></div>
 <div style="position:absolute;left:70px;right:70px;top:960px;height:210px;background:rgba(255,250,248,.92);border-radius:28px;display:flex;flex-direction:column;align-items:center;justify-content:space-evenly;padding:10px 40px;text-align:center">
 <div style="font-size:${s.name.length>90?27:s.name.length>45?32:38}px;line-height:1.2">${esc(s.name)}</div>${priceHtml(s)}</div>
@@ -91,13 +91,13 @@ function explain(s) {
   const body = s.body ? `<div style="font-family:Montserrat,sans-serif;font-weight:600;font-size:${fs_+2}px;line-height:1.45;color:#4a2a35;margin-bottom:30px">${esc(s.body)}</div>` : '';
   return `${slideBg(s)}
 <div class="logo" style="position:absolute;left:50px;top:44px;width:220px;height:183px"><img src="${LOGO}" style="object-position:center 40%;transform:scale(1.25)"></div>
-<div class="kicker" style="position:absolute;right:60px;top:70px;text-align:right;text-shadow:0 0 12px #fff8f4">${esc(s.kicker)}</div>
-<div style="position:absolute;right:60px;top:112px;width:700px;text-align:right;font-style:italic;font-size:54px;line-height:1.1;color:#6b2c45;text-shadow:0 0 18px #fff8f4,0 0 8px #fff8f4">${s.headline}</div>
+<div class="kicker xk" style="position:absolute;right:60px;top:70px;text-align:right;text-shadow:0 0 12px #fff8f4">${esc(s.kicker)}</div>
+<div class="hl" style="position:absolute;right:60px;top:112px;width:700px;text-align:right;font-style:italic;font-size:54px;line-height:1.1;color:#6b2c45;text-shadow:0 0 18px #fff8f4,0 0 8px #fff8f4">${s.headline}</div>
 <div style="position:absolute;left:50px;top:300px;width:600px;height:700px;background:rgba(255,250,248,.92);border-radius:28px;padding:44px 36px 14px 36px">${body}${list}</div>
 <div style="position:absolute;left:680px;top:300px;width:350px;height:520px;border-radius:175px 175px 26px 26px;overflow:hidden;border:8px solid #fff;box-shadow:0 14px 40px rgba(90,40,60,.22);background:#fff"><img src="${url(s.photo)}" style="width:100%;height:100%;object-fit:cover;object-position:${s.pos||'center'}"></div>
 <div style="position:absolute;left:680px;width:350px;top:845px;height:155px;background:rgba(255,250,248,.92);border-radius:24px;display:flex;flex-direction:column;align-items:center;justify-content:space-evenly;padding:8px 16px;text-align:center">
 <div style="font-size:${s.name.length>70?19:s.name.length>40?22:26}px;line-height:1.2">${esc(s.name)}</div>${priceHtml(s).replace('class="pill"','class="pill" style="font-size:26px;padding:8px 22px"')}</div>
-<div style="position:absolute;left:50px;right:50px;top:1030px;height:150px;display:flex;align-items:center;justify-content:center;text-align:center;font-style:italic;font-size:36px;line-height:1.2;color:#7a3550;text-shadow:0 0 14px #fff8f4">${esc(s.note||'')}</div>
+<div style="position:absolute;left:50px;right:50px;top:1030px;height:150px;display:flex;align-items:center;justify-content:center;text-align:center;font-style:italic;font-size:36px;line-height:1.2;color:#7a3550;text-shadow:0 0 14px #fff8f4">${s.note ? `<span class="ntx">${esc(s.note)}</span>` : ''}</div>
 ${dots(s)}
 <div style="position:absolute;left:0;right:0;bottom:0;height:120px;background:rgba(107,44,69,.94);display:flex;align-items:center;justify-content:center"><div class="url" style="color:#fff">sweetysspa.com</div></div>`;
 }
@@ -115,12 +115,28 @@ ${s.note ? `<div style="position:absolute;left:60px;right:60px;top:1100px;font-f
 <div style="position:absolute;left:0;right:0;bottom:0;height:130px;background:#e9b9c6;display:flex;align-items:center;justify-content:center"><div class="url">sweetysspa.com</div></div>`;
 }
 const L = { card, arch, split, slide, explain, end, info };
+// Holiday theme (Dec 13-28 2026): set "theme":"xmas" on a spec item. Uses bg-xmas-* backgrounds, Christmas-red pill with a
+// drawn Santa hat, deep red bars, light snowfall overlay and an optional "save" badge (from the real compare_at price only).
+const HAT = `<svg width="62" height="51" viewBox="0 0 78 64" style="position:absolute;left:-34px;top:-24px;transform:rotate(-22deg);filter:drop-shadow(0 3px 4px rgba(0,0,0,.25))"><path d="M8 50 C14 22 34 4 58 8 C66 10 70 22 66 34 C60 24 52 22 46 26 C40 32 38 42 38 50 Z" fill="#c8102e"/><rect x="2" y="44" width="50" height="16" rx="8" fill="#fffaf5"/><circle cx="66" cy="38" r="9" fill="#fffaf5"/></svg>`;
+function snow(){ let h='', x=7; for(let i=0;i<70;i++){ x=(x*73+41)%997; const l=(x*13)%1080, t=(x*29+i*37)%1350, r=3+(x%5); h+=`<div style="position:absolute;left:${l}px;top:${t}px;width:${r*2}px;height:${r*2}px;border-radius:50%;background:#fff;opacity:${0.35+(x%4)*0.15};box-shadow:0 0 6px rgba(255,255,255,.8)"></div>`; } return `<div style="position:absolute;inset:0;pointer-events:none">${h}</div>`; }
+function xmas(s, html){
+  html = html.replace(/rgba\(107,44,69,\.94\)/g,'rgba(150,22,42,.95)').replace(/background:#6b2c45;display:flex/g,'background:#96162a;display:flex').replace(/background:#e9b9c6;display:flex/g,'background:#96162a;display:flex').replace('background:#96162a;display:flex;align-items:center;justify-content:center"><div class="url">','background:#96162a;display:flex;align-items:center;justify-content:center"><div class="url" style="color:#fff">');
+  html = html.replace(/rgba\(255,248,244,\.35\)/g,'rgba(255,248,244,.12)');
+  html = html.replace(/<div class="pill"([^>]*)>/g, (m,a)=>`<div class="pill xp"${a}>${HAT}`);
+  if (s.save) html = html.replace(/(<div class="pill xp[\s\S]*?<\/div>)/, m => `<div style="display:flex;align-items:center;justify-content:center">${m}<div class="save">${esc(s.save)}</div></div>`);
+  // snow goes above backgrounds but below content: insert right after the first background block
+  const i = html.indexOf('</div>') + 6;
+  const panel = s.layout === 'end' ? '<div style="position:absolute;left:110px;right:110px;top:200px;height:990px;background:rgba(255,250,247,.9);border-radius:44px;box-shadow:0 18px 50px rgba(90,30,40,.25)"></div>' : '';
+  return html.slice(0,i) + snow() + panel + html.slice(i);
+}
+const XCSS = `.pill.xp{position:relative;background:#c8102e;box-shadow:0 6px 18px rgba(150,22,42,.35)}.save{display:inline-block;margin-left:14px;vertical-align:middle;background:#d4a843;color:#fff;font-family:Montserrat,sans-serif;font-weight:800;font-size:24px;letter-spacing:1px;padding:8px 18px;border-radius:12px;text-transform:uppercase}.kicker{color:#a3162d}.hl,.xk{width:auto!important;max-width:720px;background:rgba(255,250,247,.9);padding:12px 26px;border-radius:22px;text-shadow:none!important}.hl{margin-top:22px}.ntx{background:rgba(255,250,247,.9);padding:10px 28px;border-radius:20px;text-shadow:none}`;
 (async () => {
   fs.mkdirSync(outDir, { recursive: true });
   const b = await chromium.launch();
   const p = await b.newPage({ viewport: { width: 1080, height: 1350 } });
   for (const s of spec) {
-    await p.setContent(`<!doctype html><html><head>${FONTS}<style>${css}</style></head><body>${L[s.layout](s)}</body></html>`, { waitUntil: 'networkidle' });
+    const body = s.theme === 'xmas' ? xmas(s, L[s.layout](s)) : L[s.layout](s);
+    await p.setContent(`<!doctype html><html><head>${FONTS}<style>${css}${s.theme === 'xmas' ? XCSS : ''}</style></head><body>${body}</body></html>`, { waitUntil: 'networkidle' });
     await p.evaluate(() => document.fonts.ready);
     await p.screenshot({ path: path.join(outDir, s.out) });
     console.log('built', s.out);
