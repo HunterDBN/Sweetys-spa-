@@ -1,4 +1,17 @@
-# Daily Sweetys Spa posts (5 a day)
+# Daily Sweetys Spa posts
+
+## HOLIDAY SALE MODE: Dec 13 to Dec 28 2026 (Hunter, 2026-12-13). Overrides the 5-a-day mix below on those dates.
+Hunter: "Christmas/snow/holidays/winter sale ... bursting with christmas, stocking over the fireplace vibe, gingerbread, Santa hats, snow. 8 posts a day, very sale and product focused, carousels as an informative explanation of the product (uses, benefits), logo and website always on the last slide, spread the posts out through the day." Back to the normal mix below on Dec 29.
+- 8 posts a day on Instagram, Facebook and TikTok. Slots (Vancouver): 7:30 AM, 9:30 AM, 11:30 AM, 1:30 PM (how-to focus), 3:30 PM, 5:30 PM, 7:30 PM, 9:30 PM. UTC (permanent UTC-7): 14:30, 16:30, 18:30, 20:30, 22:30, 00:30+1, 02:30+1, 04:30+1.
+- Mostly explainer carousels (5 slides: hero, what it does, how to use, why it's worth it, end slide with logo + Sweety's Spa + sweetysspa.com). Use 5 to 6 carousels + 2 to 3 singles a day (singles for products with only 1 to 3 photos, e.g. jewelry). 8 fresh products a day, rotate categories (pet, lip care, kitchen/hosting, skin care, digital health, sips, jewelry, gadgets), mix price points. Lean into gift/holiday products (Christmas pet clothes, gingerbread/peppermint lip balms, hot chocolate, hosting gifts).
+- Sale focus: always show the real compare_at as strikethrough when higher, and "save": "Save $X" (real compare_at minus price, whole dollars) on the hero slide/single. Never invent discounts or deadlines.
+- Builder: every spec item gets "theme": "xmas" and a bg of xmas-fire (fireplace + stockings), xmas-ginger (gingerbread/candy cane flat lay), xmas-snow (snowy pine + ornaments) or xmas-gifts (Santa hat, cocoa, gifts, tree). Theme adds snowfall, red pill with a drawn Santa hat, deep red URL bar, cream backdrops behind headlines. Backgrounds are AI-made in Canva (design DAHdl5IJ6PU); logo and product photos are still the real files.
+- Fast path: social/build/holiday/. Write day-YYYY-MM-DD.py (see the Dec 13 and 14 examples; car() and single() from mk.py), PH=<photo folder> python3 it, `node social/build/build.js spec.json out/`, LOOK at every PNG, copy to social/images/, push, write capNN.py captions (dict C), then `python3 holiday/plan_day.py DATE PREFIX e1,e2,s1,... capNN ready/plan-DATE.json` (checks URLs = 200) and `python3 fill_ready.py`.
+- Buffer free plan = 10 scheduled posts per channel, so only ~1 day fits. Build each day completely into social/build/ready/plan-DATE.json; fill_ready.py schedules whatever fits now and the rest waits. check_queue.py marks those slots built_in_ready_plan and exits 0 while they only wait for room; it exits 1 if a slot has no built post or there is room to fill now (then run fill_ready.py).
+- Evening run (8:41 PM): fill_ready.py, then build the day after tomorrow into ready/ if it is not built yet (so a day is always built ahead), fill_ready.py again, check_queue.py must exit 0. Backup run (11:23 AM): fill_ready.py + check_queue.py; build anything missing.
+- Hosting branch for holiday images: claude/project-thread-v4mr68 (never delete it). The fetch-social-images Action also runs on that branch.
+- Dec 13 and Dec 14 done in thread "Build holiday sale posts, 8 daily". The pre-holiday Dec 13/14 posts (Heritage Salve, talking dog buttons, fireweed tea, eggshell cup, smart scale, tallow bundles, dog puzzle toy, Wild Bloom, Peach Blossom necklace, smart water bottle) were removed from Buffer unposted; they may be used again.
+
 
 ## The mix (Hunter, 2026-12-07; applies from Dec 10 2026, Dec 9 and earlier keep the old mix)
 Hunter wants mostly carousels that explain the product. Every day = 5 posts on Instagram, Facebook and TikTok:
