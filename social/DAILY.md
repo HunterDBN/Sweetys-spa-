@@ -10,7 +10,8 @@ Hunter: "Christmas/snow/holidays/winter sale ... bursting with christmas, stocki
 - Buffer free plan = 10 scheduled posts per channel, so only ~1 day fits. Build each day completely into social/build/ready/plan-DATE.json; fill_ready.py schedules whatever fits now and the rest waits. check_queue.py marks those slots built_in_ready_plan and exits 0 while they only wait for room; it exits 1 if a slot has no built post or there is room to fill now (then run fill_ready.py).
 - Evening run (8:41 PM): fill_ready.py, then build the day after tomorrow into ready/ if it is not built yet (so a day is always built ahead), fill_ready.py again, check_queue.py must exit 0. Backup run (11:23 AM): fill_ready.py + check_queue.py; build anything missing.
 - Hosting branch for holiday images: claude/project-thread-v4mr68 (never delete it). The fetch-social-images Action also runs on that branch.
-- Dec 13 and Dec 14 done in thread "Build holiday sale posts, 8 daily". The pre-holiday Dec 13/14 posts (Heritage Salve, talking dog buttons, fireweed tea, eggshell cup, smart scale, tallow bundles, dog puzzle toy, Wild Bloom, Peach Blossom necklace, smart water bottle) were removed from Buffer unposted; they may be used again.
+- Dec 13 and Dec 14 done in thread "Build holiday sale posts, 8 daily".
+- Dec 15 built by the evening run of Dec 13 (day-2026-12-15.py, cap15.py, ready/plan-2026-12-15-holiday.json). Explain-slide names over 110 characters now render at 16px so the Santa-hat pill does not cover them. The pre-holiday Dec 13/14 posts (Heritage Salve, talking dog buttons, fireweed tea, eggshell cup, smart scale, tallow bundles, dog puzzle toy, Wild Bloom, Peach Blossom necklace, smart water bottle) were removed from Buffer unposted; they may be used again.
 
 
 ## The mix (Hunter, 2026-12-07; applies from Dec 10 2026, Dec 9 and earlier keep the old mix)
