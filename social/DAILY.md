@@ -14,6 +14,7 @@ Hunter: "Christmas/snow/holidays/winter sale ... bursting with christmas, stocki
 - Dec 15 built by the evening run of Dec 13 (day-2026-12-15.py, cap15.py, ready/plan-2026-12-15-holiday.json). Explain-slide names over 110 characters now render at 16px so the Santa-hat pill does not cover them. The pre-holiday Dec 13/14 posts (Heritage Salve, talking dog buttons, fireweed tea, eggshell cup, smart scale, tallow bundles, dog puzzle toy, Wild Bloom, Peach Blossom necklace, smart water bottle) were removed from Buffer unposted; they may be used again.
 - Dec 16 built by the evening run of Dec 14 (day-2026-12-16.py, cap16.py, ready/plan-2026-12-16-holiday.json).
 - Dec 17 built by the evening run of Dec 15 (day-2026-12-17.py, cap17.py, ready/plan-2026-12-17-holiday.json).
+- Dec 18 built by the evening run of Dec 16 (day-2026-12-18.py, cap18.py, ready/plan-2026-12-18-holiday.json).
 
 
 ## The mix (Hunter, 2026-12-07; applies from Dec 10 2026, Dec 9 and earlier keep the old mix)
