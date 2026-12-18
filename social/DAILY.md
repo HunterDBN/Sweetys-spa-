@@ -15,6 +15,7 @@ Hunter: "Christmas/snow/holidays/winter sale ... bursting with christmas, stocki
 - Dec 16 built by the evening run of Dec 14 (day-2026-12-16.py, cap16.py, ready/plan-2026-12-16-holiday.json).
 - Dec 17 built by the evening run of Dec 15 (day-2026-12-17.py, cap17.py, ready/plan-2026-12-17-holiday.json).
 - Dec 18 built by the evening run of Dec 16 (day-2026-12-18.py, cap18.py, ready/plan-2026-12-18-holiday.json).
+- Dec 19 built by the evening run of Dec 17 (day-2026-12-19.py, cap19.py, ready/plan-2026-12-19-holiday.json).
 
 
 ## The mix (Hunter, 2026-12-07; applies from Dec 10 2026, Dec 9 and earlier keep the old mix)
