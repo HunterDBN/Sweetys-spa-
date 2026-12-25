@@ -22,6 +22,7 @@ Hunter: "Christmas/snow/holidays/winter sale ... bursting with christmas, stocki
 - Dec 23 built by the evening run of Dec 21 (day-2026-12-23.py, cap23.py, ready/plan-2026-12-23-holiday.json). The store answers 429 (retry-after 60, for several minutes) on products.json if the feeds are fetched in parallel: fetch one at a time, and if limited use the /collections/<handle> HTML pages for handles, then /products/<handle>.js one by one (prices in cents).
 - Dec 24 built by the evening run of Dec 22 (day-2026-12-24.py, cap24.py, ready/plan-2026-12-24-holiday.json). products.json stayed at 429 for several minutes; collection pages + /products/<handle>.js worked. Photo URLs need /cdn/shop/files/<file>.
 - Dec 25 built by the evening run of Dec 23 (day-2026-12-25.py, cap25.py, ready/plan-2026-12-25-holiday.json). products.json pages 1 to 5 worked when fetched one at a time with a 3 second pause. End-slide tagline shortened in mk.py so it no longer touches the card edges.
+- Dec 26 built by the evening run of Dec 24 (day-2026-12-26.py, cap26.py, ready/plan-2026-12-26-holiday.json).
 
 
 ## The mix (Hunter, 2026-12-07; applies from Dec 10 2026, Dec 9 and earlier keep the old mix)
