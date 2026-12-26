@@ -96,7 +96,7 @@ function explain(s) {
 <div style="position:absolute;left:50px;top:300px;width:600px;height:700px;background:rgba(255,250,248,.92);border-radius:28px;padding:44px 36px 14px 36px">${body}${list}</div>
 <div style="position:absolute;left:680px;top:300px;width:350px;height:520px;border-radius:175px 175px 26px 26px;overflow:hidden;border:8px solid #fff;box-shadow:0 14px 40px rgba(90,40,60,.22);background:#fff"><img src="${url(s.photo)}" style="width:100%;height:100%;object-fit:cover;object-position:${s.pos||'center'}"></div>
 <div style="position:absolute;left:680px;width:350px;top:845px;height:155px;background:rgba(255,250,248,.92);border-radius:24px;display:flex;flex-direction:column;align-items:center;justify-content:space-evenly;padding:8px 16px;text-align:center">
-<div style="font-size:${s.name.length>110?16:s.name.length>70?19:s.name.length>40?22:26}px;line-height:1.2">${esc(s.name)}</div>${priceHtml(s).replace('class="pill"','class="pill" style="font-size:26px;padding:8px 22px"')}</div>
+<div style="font-size:${s.name.length>90?16:s.name.length>70?19:s.name.length>40?22:26}px;line-height:1.2">${esc(s.name)}</div>${priceHtml(s).replace('class="pill"','class="pill" style="font-size:26px;padding:8px 22px"')}</div>
 <div style="position:absolute;left:50px;right:50px;top:1030px;height:150px;display:flex;align-items:center;justify-content:center;text-align:center;font-style:italic;font-size:36px;line-height:1.2;color:#7a3550;text-shadow:0 0 14px #fff8f4">${s.note ? `<span class="ntx">${esc(s.note)}</span>` : ''}</div>
 ${dots(s)}
 <div style="position:absolute;left:0;right:0;bottom:0;height:120px;background:rgba(107,44,69,.94);display:flex;align-items:center;justify-content:center"><div class="url" style="color:#fff">sweetysspa.com</div></div>`;
