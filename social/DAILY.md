@@ -24,6 +24,7 @@ Hunter: "Christmas/snow/holidays/winter sale ... bursting with christmas, stocki
 - Dec 25 built by the evening run of Dec 23 (day-2026-12-25.py, cap25.py, ready/plan-2026-12-25-holiday.json). products.json pages 1 to 5 worked when fetched one at a time with a 3 second pause. End-slide tagline shortened in mk.py so it no longer touches the card edges.
 - Dec 26 built by the evening run of Dec 24 (day-2026-12-26.py, cap26.py, ready/plan-2026-12-26-holiday.json).
 - Dec 27 built by the evening run of Dec 25 (day-2026-12-27.py, cap27.py, ready/plan-2026-12-27-holiday.json). Explain-slide names over 90 characters now render at 16px (was 110) so they clear the pill.
+- Dec 28 (last holiday day) built by the evening run of Dec 26 (day-2026-12-28.py, cap28.py, ready/plan-2026-12-28-holiday.json). Explain-slide names over 50 characters now render at 18px so the Santa hat clears two-line names. Next build is Dec 29, back to the normal 5-a-day mix, no xmas theme.
 
 
 ## The mix (Hunter, 2026-12-07; applies from Dec 10 2026, Dec 9 and earlier keep the old mix)
