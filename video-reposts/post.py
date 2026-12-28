@@ -10,7 +10,7 @@ import sys
 import urllib.error
 import urllib.request
 
-from records import parse_time, recent
+from records import caption_problem, parse_time, recent
 from render import CFG
 
 ORG, CHANNELS = CFG["buffer_organization"], CFG["channels"]
@@ -52,6 +52,10 @@ def main(draft):
     existing = {(e["node"]["channelId"], e["node"]["text"]) for e in gql(POSTS, {"o": ORG})["posts"]["edges"]}
     problems = []
     for item in recent():
+        problem = caption_problem(item)
+        if problem:
+            problems.append(f"{item['clip_name']}: {problem}")
+            continue
         waiting = [s for s, c in CHANNELS.items() if (c, item["caption"]) not in existing]
         if not waiting:
             print(f"{item['clip_name']}: already scheduled everywhere")

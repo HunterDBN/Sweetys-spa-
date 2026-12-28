@@ -14,17 +14,24 @@ def parse_time(text):
 
 def load(path):
     item = json.loads(path.read_text())
-    missing = [k for k in ("clip_id", "clip_name", "supplier", "caption", "due_at") if not item.get(k)]
+    missing = [k for k in ("clip_id", "clip_name", "due_at") if not item.get(k)]
     if missing:
         raise SystemExit(f"{path.name}: missing {', '.join(missing)}")
     if path.stem != item["clip_id"]:
         raise SystemExit(f"{path.name}: the file name must be the clip_id")
-    caption = item["caption"].lower()
-    if CFG["website"] not in caption or item["supplier"].lower() not in caption:
-        raise SystemExit(f"{path.name}: the caption must name the supplier and {CFG['website']}")
-    if len(item["caption"]) > 2200:
-        raise SystemExit(f"{path.name}: the caption is over 2,200 characters")
     return item
+
+
+def caption_problem(item):
+    """Why a clip can't be posted yet, or None. The caption is written after watching the finished video."""
+    caption, supplier = item.get("caption") or "", item.get("supplier") or ""
+    if not caption or not supplier:
+        return "no caption or supplier yet"
+    if CFG["website"] not in caption.lower() or supplier.lower() not in caption.lower():
+        return f"the caption must name the supplier and {CFG['website']}"
+    if len(caption) > 2200:
+        return "the caption is over 2,200 characters"
+    return None
 
 
 def recent():

@@ -19,5 +19,5 @@
   "clips_folder_id": "1Gh_3ZOSHbJHAzGUr8vlfz83XeVj7ej6f",
   "done_folder_id": "1fApwsHqBoW3WgN1ygIcpAqmD5788GfR4",
   "drive_folder_id": "1E2PuFDXOwCfWwJx-QYEZIKyBkC_bilgt",
-  "video_url": "https://raw.githubusercontent.com/HunterDBN/Sweetys-spa-/video-files/{clip_id}.mp4"
+  "video_url": "https://raw.githubusercontent.com/HunterDBN/Sweetys-spa-/refs/heads/video-files/{clip_id}.mp4"
 }

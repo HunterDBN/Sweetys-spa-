@@ -1,7 +1,7 @@
 name: Render supplier videos
 on:
   push:
-    branches: [claude/project-thread-71ovwj, claude/project-thread-pp7srn]
+    branches: ["claude/**"]
     paths: ["video-reposts/clips/*.json"]
   workflow_dispatch:
 permissions:
