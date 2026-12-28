@@ -28,8 +28,8 @@ The daily run writes the caption and schedules the video on Instagram, Facebook 
    product link, "Video: <supplier>", 5 hashtags. Emojis only at line ends. No medical claims, even if the product page has them.
 5. **Merge and schedule.** Open a pull request to the default branch, merge it, then run `python3 post.py` in this folder. It skips
    what is already scheduled, so it is safe to repeat. A new file can take 5 minutes to come online.
-6. **Move finished clips.** When every video in "Supplier clips" has a record here and is scheduled, move that whole Drive folder into
-   "Done", rename it to the date, create a new empty "Supplier clips" folder in its place and update `clips_folder_id`. The Drive
+6. **Move finished clips.** When every video in "Supplier clips" has a record here and is scheduled or marked `do_not_post`, move that whole Drive folder into
+   "Done", rename it to the date and create a new empty "Supplier clips" folder in its place. The Drive
    connection can only move folders it made, not Hunter's own files. A clip that lands in "Done" without a record is still found by
    step 1. The records in `clips/` are what stops a clip from posting twice.
 
