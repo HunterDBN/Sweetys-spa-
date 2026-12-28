@@ -1,0 +1,321 @@
+[
+ {
+  "layout": "slide",
+  "bg": "silk",
+  "of": 5,
+  "name": "16 healing heart pimple patches",
+  "price": "$17.00 CAD",
+  "out": "dec29-e1-1.png",
+  "idx": 1,
+  "photo": "/tmp/n/ph/pp4.jpg",
+  "pos": "center 45%",
+  "kicker": "Skin care",
+  "headline": "A little heart<br>for a rough skin day."
+ },
+ {
+  "layout": "explain",
+  "bg": "silk",
+  "of": 5,
+  "name": "16 healing heart pimple patches",
+  "price": "$17.00 CAD",
+  "out": "dec29-e1-2.png",
+  "idx": 2,
+  "photo": "/tmp/n/ph/pp3.jpg",
+  "pos": "center 55%",
+  "kicker": "What it does",
+  "headline": "Tiny hearts,<br>real skin care.",
+  "body": "Hydrocolloid patches for pimples, dry patches and ingrown hairs.",
+  "points": [
+   "1.5% salicylic acid helps unclog pores.",
+   "1.5% niacinamide calms redness.",
+   "Clear hearts for discreet days, printed for fun ones."
+  ],
+  "note": "Hands off, heart on."
+ },
+ {
+  "layout": "explain",
+  "bg": "silk",
+  "of": 5,
+  "name": "16 healing heart pimple patches",
+  "price": "$17.00 CAD",
+  "out": "dec29-e1-3.png",
+  "idx": 3,
+  "photo": "/tmp/n/ph/pp0.jpg",
+  "pos": "center",
+  "kicker": "How to use",
+  "headline": "Stick, sleep,<br>peel.",
+  "steps": [
+   "Start with clean, dry skin.",
+   "Press the patch down firmly for 4 to 5 seconds.",
+   "Leave on 6 to 10 hours. Overnight is best.",
+   "Peel off and toss. Repeat if you like."
+  ],
+  "note": "Sensitive skin? Do a patch test first."
+ },
+ {
+  "layout": "explain",
+  "bg": "silk",
+  "of": 5,
+  "name": "16 healing heart pimple patches",
+  "price": "$17.00 CAD",
+  "out": "dec29-e1-4.png",
+  "idx": 4,
+  "photo": "/tmp/n/ph/pp2.jpg",
+  "pos": "center 60%",
+  "kicker": "Why it's worth it",
+  "headline": "Small price,<br>calmer skin days.",
+  "points": [
+   "16 patches for $17.00.",
+   "Leaping Bunny certified and vegan.",
+   "No parabens or sulfates.",
+   "Recyclable or compostable packaging."
+  ],
+  "note": "Easy to keep in your bag."
+ },
+ {
+  "layout": "end",
+  "bg": "silk",
+  "out": "dec29-e1-5.png",
+  "idx": 5,
+  "of": 5,
+  "headline": "Your Everyday Escaped. Delivered."
+ },
+ {
+  "out": "dec29-e2-1.png",
+  "layout": "slide",
+  "idx": 1,
+  "of": 5,
+  "photo": "/tmp/n/ph/dg0.jpg",
+  "kicker": "Pet space",
+  "headline": "Dinner that<br>makes them think.",
+  "name": "Interactive Dog Puzzle Toy For IQ Improvement And Slow Feeding Suitable For All Sizes Pets Nutritious Diet-Friendly Non-Electric Plastic Pets Game Pet Products",
+  "price": "$60.99 CAD",
+  "was": "$87.99"
+ },
+ {
+  "out": "dec29-e2-2.png",
+  "layout": "explain",
+  "idx": 2,
+  "of": 5,
+  "photo": "/tmp/n/ph/dg3.jpg",
+  "kicker": "What it does",
+  "headline": "Play, think,<br>eat slower.",
+  "body": "A treat-dispensing puzzle toy that rewards your dog with food.",
+  "points": [
+   "Builds problem-solving as your dog earns each reward.",
+   "Doubles as a slow feeder for dogs that gulp their food.",
+   "Gives a bored dog something fun to do."
+  ],
+  "name": "Interactive Dog Puzzle Toy For IQ Improvement And Slow Feeding Suitable For All Sizes Pets Nutritious Diet-Friendly Non-Electric Plastic Pets Game Pet Products",
+  "price": "$60.99 CAD",
+  "note": "Non-electric. No batteries, no charging."
+ },
+ {
+  "out": "dec29-e2-3.png",
+  "layout": "explain",
+  "idx": 3,
+  "of": 5,
+  "photo": "/tmp/n/ph/dg1.jpg",
+  "kicker": "How to use",
+  "headline": "Four easy<br>steps.",
+  "steps": [
+   "Turn the clear cover counterclockwise and add food or treats.",
+   "Close it and turn clockwise to lock.",
+   "Guide your dog's paw to press a food button.",
+   "Repeat until they find the food on their own."
+  ],
+  "name": "Interactive Dog Puzzle Toy For IQ Improvement And Slow Feeding Suitable For All Sizes Pets Nutritious Diet-Friendly Non-Electric Plastic Pets Game Pet Products",
+  "price": "$60.99 CAD",
+  "note": "Patience pays off. They learn fast."
+ },
+ {
+  "out": "dec29-e2-4.png",
+  "layout": "explain",
+  "idx": 4,
+  "of": 5,
+  "photo": "/tmp/n/ph/dg2.jpg",
+  "kicker": "Why you'll love it",
+  "headline": "A happier,<br>calmer pup.",
+  "points": [
+   "One toy for mealtime and brain games.",
+   "Suits dogs of all sizes.",
+   "Now $60.99 CAD, down from $87.99.",
+   "Nothing to plug in or charge."
+  ],
+  "name": "Interactive Dog Puzzle Toy For IQ Improvement And Slow Feeding Suitable For All Sizes Pets Nutritious Diet-Friendly Non-Electric Plastic Pets Game Pet Products",
+  "price": "$60.99 CAD",
+  "note": "A gift for the smartest dog you know."
+ },
+ {
+  "out": "dec29-e2-5.png",
+  "layout": "end",
+  "idx": 5,
+  "of": 5,
+  "headline": "Your Everyday Escaped. Delivered."
+ },
+ {
+  "out": "dec29-e3-1.png",
+  "layout": "slide",
+  "idx": 1,
+  "of": 5,
+  "photo": "/tmp/n/ph/wb1.jpg",
+  "kicker": "Sips of serenity",
+  "headline": "Rose petals,<br>by the spoonful.",
+  "name": "Wild Bloom (Rose & Meadow)",
+  "price": "$50.00 CAD",
+  "bg": "marble"
+ },
+ {
+  "out": "dec29-e3-2.png",
+  "layout": "explain",
+  "idx": 2,
+  "of": 5,
+  "photo": "/tmp/n/ph/wb3.jpg",
+  "kicker": "What it is",
+  "headline": "A meadow,<br>in powder.",
+  "body": "A 105g shaker of organic rose petals, wild rosehips and calendula with turmeric, ginger and lemon zest.",
+  "points": [
+   "All organic, except wild-harvested rosehips.",
+   "Rosehips hand-collected after the first frost.",
+   "Small-batch blended in ceramic vessels."
+  ],
+  "name": "Wild Bloom (Rose & Meadow)",
+  "price": "$50.00 CAD",
+  "note": "Floral, citrusy and gently warm.",
+  "bg": "marble"
+ },
+ {
+  "out": "dec29-e3-3.png",
+  "layout": "explain",
+  "idx": 3,
+  "of": 5,
+  "photo": "/tmp/n/ph/wb2.png",
+  "pos": "center 45%",
+  "kicker": "How to use",
+  "headline": "Four ways<br>to enjoy it.",
+  "steps": [
+   "Morning: stir ½ teaspoon into warm water.",
+   "Whisk ½ tsp into warm milk for a floral latte.",
+   "Dust it over oats or ripe fruit.",
+   "Evening: fold into dark chocolate or honey."
+  ],
+  "name": "Wild Bloom (Rose & Meadow)",
+  "price": "$50.00 CAD",
+  "note": "Save this for your next slow morning.",
+  "bg": "marble"
+ },
+ {
+  "out": "dec29-e3-4.png",
+  "layout": "explain",
+  "idx": 4,
+  "of": 5,
+  "photo": "/tmp/n/ph/wb0.png",
+  "kicker": "Why it's worth it",
+  "headline": "Landscape,<br>not spice.",
+  "points": [
+   "Rose petals, picked by hand in the morning.",
+   "Turmeric is tested three times for purity.",
+   "3g gives a generous amount of vitamin C.",
+   "One 105 g shaker, $50.00."
+  ],
+  "name": "Wild Bloom (Rose & Meadow)",
+  "price": "$50.00 CAD",
+  "note": "Only what the earth yields in season.",
+  "bg": "marble"
+ },
+ {
+  "out": "dec29-e3-5.png",
+  "layout": "end",
+  "idx": 5,
+  "of": 5,
+  "headline": "Your Everyday Escaped. Delivered.",
+  "bg": "marble"
+ },
+ {
+  "out": "dec29-e4-1.png",
+  "layout": "slide",
+  "idx": 1,
+  "of": 5,
+  "photo": "/tmp/n/ph/bt0.jpg",
+  "kicker": "Kitchen essentials",
+  "headline": "Know every sip<br>before you sip.",
+  "name": "Smart Insulated Water Bottle with Temperature Display & Tea Infuser – 316 Stainless Steel | 500ml",
+  "price": "$28.99 CAD",
+  "bg": "silk"
+ },
+ {
+  "out": "dec29-e4-2.png",
+  "layout": "explain",
+  "idx": 2,
+  "of": 5,
+  "photo": "/tmp/n/ph/bt4.jpg",
+  "pos": "60% center",
+  "kicker": "What it does",
+  "headline": "Smart, sealed,<br>steeped right.",
+  "body": "A 500ml insulated bottle with a temperature display on the lid and a built-in tea separator.",
+  "points": [
+   "See your drink's exact temperature at a glance.",
+   "Keeps tea leaves apart for no bitter over-brewing.",
+   "316 stainless steel liner, no metallic taste."
+  ],
+  "name": "Smart Insulated Water Bottle with Temperature Display & Tea Infuser – 316 Stainless Steel | 500ml",
+  "price": "$28.99 CAD",
+  "note": "In Red or White.",
+  "bg": "silk"
+ },
+ {
+  "out": "dec29-e4-3.png",
+  "layout": "explain",
+  "idx": 3,
+  "of": 5,
+  "photo": "/tmp/n/ph/bt0.jpg",
+  "pos": "15% center",
+  "kicker": "How to use",
+  "headline": "Three easy<br>steps.",
+  "steps": [
+   "Fill it with your hot or cold drink.",
+   "The sensor reads and shows the temperature.",
+   "Replace the battery when needed."
+  ],
+  "name": "Smart Insulated Water Bottle with Temperature Display & Tea Infuser – 316 Stainless Steel | 500ml",
+  "price": "$28.99 CAD",
+  "note": "Add loose tea to the infuser for a fresh brew.",
+  "bg": "silk"
+ },
+ {
+  "out": "dec29-e4-4.png",
+  "layout": "explain",
+  "idx": 4,
+  "of": 5,
+  "photo": "/tmp/n/ph/bt0.jpg",
+  "pos": "80% center",
+  "kicker": "Why it's worth it",
+  "headline": "One bottle,<br>all day.",
+  "points": [
+   "Hot up to 12 hours, cold up to 6.",
+   "Fits cup holders, gym bags and backpack pockets.",
+   "Just $28.99 CAD."
+  ],
+  "name": "Smart Insulated Water Bottle with Temperature Display & Tea Infuser – 316 Stainless Steel | 500ml",
+  "price": "$28.99 CAD",
+  "note": "Coffee at 8, iced water at the gym, tea at your desk.",
+  "bg": "silk"
+ },
+ {
+  "out": "dec29-e4-5.png",
+  "layout": "end",
+  "idx": 5,
+  "of": 5,
+  "headline": "Your Everyday Escaped. Delivered.",
+  "bg": "silk"
+ },
+ {
+  "out": "dec29-s1.png",
+  "layout": "arch",
+  "photo": "/tmp/p/ph/pb2.jpg",
+  "kicker": "The jewelry collection",
+  "headline": "Wear your<br>new beginning.",
+  "name": "Peach Blossom Pendant Necklace",
+  "price": "$39.00 CAD"
+ }
+]
