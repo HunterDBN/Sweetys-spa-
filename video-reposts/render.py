@@ -1,6 +1,6 @@
 """Add the outro to a supplier clip and make a 1080x1920 MP4 under the size limit.
 
-Usage: python3 scripts/render.py CLIP OUTRO OUT.mp4
+Usage: python3 render.py CLIP OUTRO OUT.mp4
 
 Clips that are not 9:16 are fitted whole over a blurred copy of themselves, so nothing is cropped away.
 """
@@ -9,7 +9,7 @@ import pathlib
 import subprocess
 import sys
 
-ROOT = pathlib.Path(__file__).resolve().parent.parent
+ROOT = pathlib.Path(__file__).resolve().parent
 CFG = json.loads((ROOT / "config.json").read_text())
 W, H, FPS, AUDIO_KBPS = 1080, 1920, 30, 160
 FONT = "/usr/share/fonts/truetype/lato/Lato-Bold.ttf"
