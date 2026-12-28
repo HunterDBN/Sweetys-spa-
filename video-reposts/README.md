@@ -21,8 +21,9 @@ The daily run writes the caption and schedules the video on Instagram, Facebook 
    - Another brand's outro or logo (Holistix Health, A Mother's Passion): set `clip_end` to the second before it starts, push
      again and look at the new file.
    - The outro is complete, with sweetysspa.com under the logo.
-   - Text or speech in the clip that makes a medical claim, or a supplier or product you can't identify: set `"do_not_post": true`
-     and ask Hunter.
+   - A supplier or product you can't identify: set `"do_not_post": true` and ask Hunter. Post the other clips.
+   Hunter chose on 2026-12-28 to post every clip, even when the supplier's own on-screen text makes a medical claim.
+   The caption still makes none.
 4. **Write the caption.** Add `supplier`, `product` and `caption`. Strong hook, benefit, a line of personal growth, price and
    product link, "Video: <supplier>", 5 hashtags. Emojis only at line ends. No medical claims, even if the product page has them.
 5. **Merge and schedule.** Open a pull request to the default branch, merge it, then run `python3 post.py` in this folder. It skips
@@ -32,4 +33,5 @@ The daily run writes the caption and schedules the video on Instagram, Facebook 
    connection can only move folders it made, not Hunter's own files. A clip that lands in "Done" without a record is still found by
    step 1. The records in `clips/` are what stops a clip from posting twice.
 
-Buffer holds 10 scheduled posts per channel. The daily image posts leave 2 of those places free for the videos.
+Buffer holds 10 scheduled posts per channel, shared with the daily image posts. Those fill all 10 places in the evening and leave
+at least 2 free after the 10:30 AM post, so schedule videos after 10:30 AM, for the same day only.
