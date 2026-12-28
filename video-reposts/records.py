@@ -22,6 +22,12 @@ def load(path):
     return item
 
 
+def video_name(item):
+    """A new cut gets a new name, because GitHub keeps serving an old file under the same name for a while."""
+    end = item.get("clip_end")
+    return item["clip_id"] + (f"-{round(end * 10)}" if end else "") + ".mp4"
+
+
 def caption_problem(item):
     """Why a clip can't be posted yet, or None. The caption is written after watching the finished video."""
     caption, supplier = item.get("caption") or "", item.get("supplier") or ""

@@ -7,7 +7,7 @@ import subprocess
 import sys
 import tempfile
 
-from records import recent
+from records import recent, video_name
 from render import CFG, render
 
 
@@ -24,21 +24,21 @@ def download(file_id, target):
 def main(video_dir):
     video_dir = pathlib.Path(video_dir)
     items = recent()
-    keep = {f"{i['clip_id']}.mp4" for i in items}
+    keep = {video_name(i) for i in items}
     for old in video_dir.glob("*.mp4"):
         if old.name not in keep:
             old.unlink()  # posted more than two days ago
     with tempfile.TemporaryDirectory() as tmp:
         outro = pathlib.Path(tmp) / "outro.mp4"
         for item in items:
-            final = video_dir / f"{item['clip_id']}.mp4"
+            final = video_dir / video_name(item)
             if final.exists():
                 continue
             if not outro.exists():
                 download(CFG["outro_file_id"], outro)
             raw = pathlib.Path(tmp) / item["clip_id"]
             download(item["clip_id"], raw)
-            render(raw, outro, final)
+            render(raw, outro, final, item.get("clip_end"))
 
 
 if __name__ == "__main__":

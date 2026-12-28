@@ -10,7 +10,7 @@ import sys
 import urllib.error
 import urllib.request
 
-from records import caption_problem, parse_time, recent
+from records import caption_problem, parse_time, recent, video_name
 from render import CFG
 
 ORG, CHANNELS = CFG["buffer_organization"], CFG["channels"]
@@ -62,7 +62,7 @@ def main(draft):
         if not waiting:
             print(f"{item['clip_name']}: already scheduled everywhere")
             continue
-        url = CFG["video_url"].format(clip_id=item["clip_id"])
+        url = CFG["video_url"] + video_name(item)
         if not is_live(url):
             problems.append(f"{item['clip_name']}: the finished video is not online yet")
             continue

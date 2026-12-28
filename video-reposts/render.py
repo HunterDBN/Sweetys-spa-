@@ -44,8 +44,10 @@ def sound(index, has_audio, seconds, label):
             f"apad,atrim=0:{seconds:.3f},asetpts=PTS-STARTPTS[{label}]")
 
 
-def render(clip, outro, out):
+def render(clip, outro, out, clip_end=None):
+    """clip_end: second at which to stop the clip, for clips that already end in another brand's outro."""
     clip_s, clip_audio = probe(clip)
+    clip_s = min(clip_s, clip_end or clip_s)
     outro_s, outro_audio = probe(outro)
     o = CFG["website_overlay"]
     start = max(0, outro_s - o["last_seconds"])
@@ -65,7 +67,7 @@ def render(clip, outro, out):
         raise SystemExit(f"{clip} is {clip_s:.0f} s long, too long to stay under {CFG['max_mb']} MB with good quality")
     rate = int(min(8000, room))
     subprocess.run([
-        "ffmpeg", "-v", "error", "-y", "-i", str(clip), "-i", str(outro), "-filter_complex", graph,
+        "ffmpeg", "-v", "error", "-y", "-t", f"{clip_s:.3f}", "-i", str(clip), "-i", str(outro), "-filter_complex", graph,
         "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "medium", "-crf", "20",
         "-maxrate", f"{rate}k", "-bufsize", f"{rate}k", "-profile:v", "high", "-pix_fmt", "yuv420p",
         "-g", str(FPS * 2), "-c:a", "aac", "-b:a", f"{AUDIO_KBPS}k", "-movflags", "+faststart",
