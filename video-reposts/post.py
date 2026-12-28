@@ -52,6 +52,8 @@ def main(draft):
     existing = {(e["node"]["channelId"], e["node"]["text"]) for e in gql(POSTS, {"o": ORG})["posts"]["edges"]}
     problems = []
     for item in recent():
+        if item.get("do_not_post"):
+            continue
         problem = caption_problem(item)
         if problem:
             problems.append(f"{item['clip_name']}: {problem}")
