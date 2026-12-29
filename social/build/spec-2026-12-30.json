@@ -1,0 +1,319 @@
+[
+ {
+  "out": "dec30-e1-1.png",
+  "layout": "slide",
+  "bg": "linen",
+  "idx": 1,
+  "of": 5,
+  "name": "Reusable Snack Bag Biscuit seal Bag",
+  "price": "From $35.99 CAD",
+  "photo": "/tmp/w/ph/bag7.jpg",
+  "kicker": "Kitchen essentials",
+  "headline": "The cookie jar<br>that folds flat.",
+  "was": "$48.99"
+ },
+ {
+  "out": "dec30-e1-2.png",
+  "layout": "explain",
+  "bg": "linen",
+  "idx": 2,
+  "of": 5,
+  "name": "Reusable Snack Bag Biscuit seal Bag",
+  "price": "From $35.99 CAD",
+  "photo": "/tmp/w/ph/bag0.jpg",
+  "kicker": "What it does",
+  "headline": "Looks like a jar.<br>Zips like a bag.",
+  "body": "Reusable zip bags printed like mason jars, for snacks and leftovers.",
+  "points": [
+   "Zipper seal is easy to open and close.",
+   "Helps keep out water and lock in odours.",
+   "Made of food grade PE plastic."
+  ],
+  "note": "Pantry pretty, lunch bag ready."
+ },
+ {
+  "out": "dec30-e1-3.png",
+  "layout": "explain",
+  "bg": "linen",
+  "idx": 3,
+  "of": 5,
+  "name": "Reusable Snack Bag Biscuit seal Bag",
+  "price": "From $35.99 CAD",
+  "photo": "/tmp/w/ph/bag1.jpg",
+  "pos": "60% center",
+  "kicker": "How to use",
+  "headline": "Fill, zip,<br>go.",
+  "steps": [
+   "Fill it with cookies, candy, nuts or berries.",
+   "Press the zipper closed from end to end.",
+   "Pop it in the fridge, pantry or your bag.",
+   "Empty it, clean it and use it again."
+  ],
+  "note": "Snacks sorted for the whole week."
+ },
+ {
+  "out": "dec30-e1-4.png",
+  "layout": "explain",
+  "bg": "linen",
+  "idx": 4,
+  "of": 5,
+  "name": "Reusable Snack Bag Biscuit seal Bag",
+  "price": "From $35.99 CAD",
+  "photo": "/tmp/w/ph/bag6.jpg",
+  "pos": "40% center",
+  "kicker": "Why it's worth it",
+  "headline": "Less mess,<br>more charm.",
+  "points": [
+   "See what you have at a glance.",
+   "Takes less room than glass jars.",
+   "Several sizes, colours and pack counts.",
+   "Now from $35.99 CAD, was $48.99."
+  ],
+  "note": "A fresh start for your fridge and pantry."
+ },
+ {
+  "out": "dec30-e1-5.png",
+  "layout": "end",
+  "bg": "linen",
+  "idx": 5,
+  "of": 5,
+  "headline": "Your Everyday Escaped. Delivered."
+ },
+ {
+  "out": "dec30-e2-1.png",
+  "layout": "slide",
+  "bg": "silk",
+  "idx": 1,
+  "of": 5,
+  "photo": "/tmp/w/ph/btn2.jpg",
+  "kicker": "Pet space",
+  "headline": "What if your dog<br>could tell you?",
+  "name": "interactive dog training buttons – Recordable Talking Buttons for Dog Communication & Pet Training",
+  "price": "From $27.99 CAD",
+  "was": "$32.99"
+ },
+ {
+  "out": "dec30-e2-2.png",
+  "layout": "explain",
+  "bg": "silk",
+  "idx": 2,
+  "of": 5,
+  "photo": "/tmp/w/ph/btn7.jpg",
+  "kicker": "What it does",
+  "headline": "Buttons that<br>speak for them.",
+  "body": "Recordable talking buttons that help your dog learn words and tell you what they need.",
+  "points": [
+   "Record your own voice: food, walk, play, outside.",
+   "Non-slip base mat keeps the buttons in place.",
+   "Pet-safe, durable design with one-press recording."
+  ],
+  "name": "interactive dog training buttons – Recordable Talking Buttons for Dog Communication & Pet Training",
+  "price": "From $27.99 CAD",
+  "note": "Train smarter. Communicate better."
+ },
+ {
+  "out": "dec30-e2-3.png",
+  "layout": "explain",
+  "bg": "silk",
+  "idx": 3,
+  "of": 5,
+  "photo": "/tmp/w/ph/btn8.jpg",
+  "kicker": "How to use",
+  "headline": "Four easy<br>steps.",
+  "steps": [
+   "Record a word on each button, like \"walk\" or \"food\".",
+   "Set the buttons on the non-slip mat where your dog plays.",
+   "Press the button yourself before each walk or meal.",
+   "Reward your dog each time they press it."
+  ],
+  "name": "interactive dog training buttons – Recordable Talking Buttons for Dog Communication & Pet Training",
+  "price": "From $27.99 CAD",
+  "note": "Short, fun sessions work best."
+ },
+ {
+  "out": "dec30-e2-4.png",
+  "layout": "explain",
+  "bg": "silk",
+  "idx": 4,
+  "of": 5,
+  "photo": "/tmp/w/ph/btn11.jpg",
+  "kicker": "Why you'll love it",
+  "headline": "A closer bond,<br>every day.",
+  "points": [
+   "Mental stimulation for puppies and adult dogs.",
+   "Turns training into a fun, rewarding game.",
+   "Mats from $27.99 CAD, single buttons from $36.99."
+  ],
+  "name": "interactive dog training buttons – Recordable Talking Buttons for Dog Communication & Pet Training",
+  "price": "From $27.99 CAD",
+  "note": "Set a little goal for two this New Year."
+ },
+ {
+  "out": "dec30-e2-5.png",
+  "layout": "end",
+  "bg": "silk",
+  "idx": 5,
+  "of": 5,
+  "headline": "Your Everyday Escaped. Delivered."
+ },
+ {
+  "out": "dec30-e3-1.png",
+  "layout": "slide",
+  "idx": 1,
+  "of": 5,
+  "photo": "/tmp/w/ph/fw0.jpg",
+  "kicker": "Sips of serenity",
+  "headline": "A wild sip<br>of the Kootenays.",
+  "name": "Wild-Harvested Canadian Fireweed Tea",
+  "price": "From $16.00 CAD"
+ },
+ {
+  "out": "dec30-e3-2.png",
+  "layout": "explain",
+  "idx": 2,
+  "of": 5,
+  "photo": "/tmp/w/ph/fw1.jpg",
+  "kicker": "What it is",
+  "headline": "Hand-harvested<br>in BC.",
+  "body": "Fireweed tea, wild and hand-harvested in limited quantities in the Rossland Range of the Kootenays.",
+  "points": [
+   "Whole plant, harvested with care for sustainability.",
+   "A seasonal delicacy from British Columbia.",
+   "Comes in 50g, 100g and 300g bags."
+  ],
+  "name": "Wild-Harvested Canadian Fireweed Tea",
+  "price": "From $16.00 CAD",
+  "note": "Blooming Sally, as the old-timers call it."
+ },
+ {
+  "out": "dec30-e3-3.png",
+  "layout": "explain",
+  "idx": 3,
+  "of": 5,
+  "photo": "/tmp/w/ph/fw0.jpg",
+  "pos": "center 40%",
+  "kicker": "How to brew",
+  "headline": "Four simple<br>steps.",
+  "steps": [
+   "Place 2 to 3 tbsp of dried fireweed in a teapot or cup.",
+   "Pour hot water over the herbs and cover with a lid.",
+   "Steep for 10 to 30 minutes.",
+   "Strain, squeeze out the leaves, and enjoy."
+  ],
+  "name": "Wild-Harvested Canadian Fireweed Tea",
+  "price": "From $16.00 CAD",
+  "note": "Save this for your next tea ritual."
+ },
+ {
+  "out": "dec30-e3-4.png",
+  "layout": "explain",
+  "idx": 4,
+  "of": 5,
+  "photo": "/tmp/w/ph/fw1.jpg",
+  "pos": "70% center",
+  "kicker": "Make it yours",
+  "headline": "Two ways<br>to enjoy it.",
+  "points": [
+   "Sweeten with honey, stevia or licorice root powder.",
+   "Freeze it into ice cubes or popsicles for summer.",
+   "Start with the 50g bag for $16.00 CAD."
+  ],
+  "name": "Wild-Harvested Canadian Fireweed Tea",
+  "price": "From $16.00 CAD",
+  "note": "A true taste of Canadian wilderness."
+ },
+ {
+  "out": "dec30-e3-5.png",
+  "layout": "end",
+  "idx": 5,
+  "of": 5,
+  "headline": "Your Everyday Escaped. Delivered."
+ },
+ {
+  "out": "dec30-e4-1.png",
+  "layout": "slide",
+  "bg": "marble",
+  "idx": 1,
+  "of": 5,
+  "photo": "/tmp/w/ph/scale0.jpg",
+  "kicker": "Digital health",
+  "headline": "More than<br>a number.",
+  "name": "Electronic Smart Bluetooth Body Weight Scale",
+  "price": "From $88.99 CAD",
+  "was": "$98.99"
+ },
+ {
+  "out": "dec30-e4-2.png",
+  "layout": "explain",
+  "bg": "marble",
+  "idx": 2,
+  "of": 5,
+  "photo": "/tmp/w/ph/scale1.jpg",
+  "kicker": "What it does",
+  "headline": "Your whole<br>picture.",
+  "body": "A smart scale that measures body composition and syncs to your phone over Bluetooth.",
+  "points": [
+   "Weight, body fat percentage, muscle mass and BMI.",
+   "Data syncs to an easy-to-use app.",
+   "Recognizes multiple users and stores their data."
+  ],
+  "name": "Electronic Smart Bluetooth Body Weight Scale",
+  "price": "From $88.99 CAD",
+  "note": "Progress you can actually see."
+ },
+ {
+  "out": "dec30-e4-3.png",
+  "layout": "explain",
+  "bg": "marble",
+  "idx": 3,
+  "of": 5,
+  "photo": "/tmp/w/ph/scale5.jpg",
+  "kicker": "How to use",
+  "headline": "Four easy<br>steps.",
+  "steps": [
+   "Place the scale on a flat, hard floor.",
+   "Pair it with the app over Bluetooth.",
+   "Step on barefoot and read the LCD display.",
+   "Check your trends in the app over time."
+  ],
+  "name": "Electronic Smart Bluetooth Body Weight Scale",
+  "price": "From $88.99 CAD",
+  "note": "Same time each day gives the clearest trend."
+ },
+ {
+  "out": "dec30-e4-4.png",
+  "layout": "explain",
+  "bg": "marble",
+  "idx": 4,
+  "of": 5,
+  "photo": "/tmp/w/ph/scale6.jpg",
+  "kicker": "Why it's worth it",
+  "headline": "Sleek, smart,<br>shared.",
+  "points": [
+   "Fits neatly in any bathroom or bedroom.",
+   "One scale for the whole family.",
+   "Now from $88.99 CAD, in White or Black."
+  ],
+  "name": "Electronic Smart Bluetooth Body Weight Scale",
+  "price": "From $88.99 CAD",
+  "note": "A New Year's goal, started right."
+ },
+ {
+  "out": "dec30-e4-5.png",
+  "layout": "end",
+  "bg": "marble",
+  "idx": 5,
+  "of": 5,
+  "headline": "Your Everyday Escaped. Delivered."
+ },
+ {
+  "out": "dec30-s1.png",
+  "layout": "card",
+  "bg": "silk",
+  "photo": "/tmp/w/ph/cup0.jpg",
+  "headline": "Sip slowly. Bloom daily.",
+  "name": "12oz Eggshell Coffee Cup Gift idea Drinkware",
+  "price": "$19.99 CAD",
+  "was": "$39.99"
+ }
+]
