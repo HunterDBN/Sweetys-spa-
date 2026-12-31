@@ -1,0 +1,311 @@
+[
+ {
+  "out": "jan01-e1-1.png",
+  "layout": "slide",
+  "idx": 1,
+  "of": 5,
+  "name": "360° Rotating Rice & Grain Storage Container – Sealed Cereal Dispenser with Moisture-Proof Design",
+  "price": "From $113.99 CAD",
+  "photo": "/tmp/w/ph/rice6.jpg",
+  "kicker": "Kitchen reset",
+  "headline": "New year,<br>calmer pantry.",
+  "bg": "silk",
+  "was": "$140.99"
+ },
+ {
+  "out": "jan01-e1-2.png",
+  "layout": "explain",
+  "idx": 2,
+  "of": 5,
+  "name": "360° Rotating Rice & Grain Storage Container – Sealed Cereal Dispenser with Moisture-Proof Design",
+  "price": "From $113.99 CAD",
+  "photo": "/tmp/w/ph/rice2.png",
+  "kicker": "What it does",
+  "headline": "Six grains,<br>one neat spin.",
+  "body": "A sealed container that keeps dry goods sorted on a 360° rotating base.",
+  "points": [
+   "Sealed design keeps out moisture and dust.",
+   "Separate sections for rice, oats, beans and more.",
+   "Food-safe plastic, made for daily use."
+  ],
+  "bg": "silk"
+ },
+ {
+  "out": "jan01-e1-3.png",
+  "layout": "explain",
+  "idx": 3,
+  "of": 5,
+  "name": "360° Rotating Rice & Grain Storage Container – Sealed Cereal Dispenser with Moisture-Proof Design",
+  "price": "From $113.99 CAD",
+  "photo": "/tmp/w/ph/rice5.jpg",
+  "kicker": "How to use",
+  "headline": "Fill, spin,<br>scoop.",
+  "steps": [
+   "Lift the lid and fill each section.",
+   "Close it to keep everything sealed.",
+   "Turn it to the grain you want.",
+   "Pull out the drawer and pour."
+  ],
+  "note": "Dinner starts with one less mess.",
+  "bg": "silk"
+ },
+ {
+  "out": "jan01-e1-4.png",
+  "layout": "explain",
+  "idx": 4,
+  "of": 5,
+  "name": "360° Rotating Rice & Grain Storage Container – Sealed Cereal Dispenser with Moisture-Proof Design",
+  "price": "From $113.99 CAD",
+  "photo": "/tmp/w/ph/rice6.jpg",
+  "pos": "70% center",
+  "kicker": "Why it's worth it",
+  "headline": "Pretty enough<br>for the counter.",
+  "points": [
+   "One container instead of six half-open bags.",
+   "Styles hold from 3.6 kg up to 12.5 kg.",
+   "Green, grey and white finishes.",
+   "Now from $113.99 CAD, was $140.99."
+  ],
+  "note": "A tidy shelf, a clearer head.",
+  "bg": "silk"
+ },
+ {
+  "out": "jan01-e1-5.png",
+  "layout": "end",
+  "idx": 5,
+  "of": 5,
+  "headline": "Your Everyday Escaped. Delivered.",
+  "bg": "silk"
+ },
+ {
+  "out": "jan01-e2-1.png",
+  "layout": "slide",
+  "idx": 1,
+  "of": 5,
+  "name": "Pet Booster Seat - Cat and Dog Car Seat  Front seat",
+  "price": "$200.99 CAD",
+  "photo": "/tmp/w/ph/boost0.jpg",
+  "kicker": "Pet space",
+  "headline": "Shotgun,<br>but make it cozy.",
+  "bg": "marble"
+ },
+ {
+  "out": "jan01-e2-2.png",
+  "layout": "explain",
+  "idx": 2,
+  "of": 5,
+  "name": "Pet Booster Seat - Cat and Dog Car Seat  Front seat",
+  "price": "$200.99 CAD",
+  "photo": "/tmp/w/ph/boost1.jpg",
+  "kicker": "What it does",
+  "headline": "Their own spot<br>up front.",
+  "body": "A soft, cushioned car seat that gives your cat or dog a cozy place to settle on every drive.",
+  "points": [
+   "Fits on the front seat.",
+   "60 x 50 x 43 cm.",
+   "Soft, durable cloth in creamy white."
+  ],
+  "bg": "marble"
+ },
+ {
+  "out": "jan01-e2-3.png",
+  "layout": "explain",
+  "idx": 3,
+  "of": 5,
+  "name": "Pet Booster Seat - Cat and Dog Car Seat  Front seat",
+  "price": "$200.99 CAD",
+  "photo": "/tmp/w/ph/boost4.jpg",
+  "kicker": "How to use",
+  "headline": "Ready for<br>the road.",
+  "steps": [
+   "Set it on the seat and fasten the straps.",
+   "Let your pet sniff it out before you drive.",
+   "Settle them in with a favourite blanket.",
+   "Start with a short trip around the block."
+  ],
+  "note": "Slow starts make happy travellers.",
+  "bg": "marble"
+ },
+ {
+  "out": "jan01-e2-4.png",
+  "layout": "explain",
+  "idx": 4,
+  "of": 5,
+  "name": "Pet Booster Seat - Cat and Dog Car Seat  Front seat",
+  "price": "$200.99 CAD",
+  "photo": "/tmp/w/ph/boost2.jpg",
+  "kicker": "Why you'll love it",
+  "headline": "Goes where<br>you both go.",
+  "points": [
+   "Carry handles for the trip from car to cabin.",
+   "Neutral colour that suits any car.",
+   "High, padded sides to lean on."
+  ],
+  "note": "More adventures, together.",
+  "bg": "marble"
+ },
+ {
+  "out": "jan01-e2-5.png",
+  "layout": "end",
+  "idx": 5,
+  "of": 5,
+  "headline": "Your Everyday Escaped. Delivered.",
+  "bg": "marble"
+ },
+ {
+  "out": "jan01-s1.png",
+  "layout": "arch",
+  "photo": "/tmp/w/ph/tote0.jpg",
+  "kicker": "Everyday carry",
+  "headline": "Slow mornings,<br>to go.",
+  "name": "Matcha Love Cotton Canvas Tote Bag - Green Tea Illustration Eco Grocery Bag",
+  "price": "$21.99 CAD",
+  "pos": "center 60%"
+ },
+ {
+  "out": "jan01-e3-1.png",
+  "layout": "slide",
+  "idx": 1,
+  "of": 5,
+  "name": "Collagen Hair Mask Nuts Oil Hair Conditioner",
+  "price": "$31.99 CAD",
+  "photo": "/tmp/w/ph/col0.jpg",
+  "kicker": "Hair care",
+  "headline": "Soft hair,<br>slow Friday."
+ },
+ {
+  "out": "jan01-e3-2.png",
+  "layout": "explain",
+  "idx": 2,
+  "of": 5,
+  "name": "Collagen Hair Mask Nuts Oil Hair Conditioner",
+  "price": "$31.99 CAD",
+  "photo": "/tmp/w/ph/col4.jpg",
+  "kicker": "What it does",
+  "headline": "A deep drink<br>for dry hair.",
+  "body": "A rich, creamy hair mask that moisturizes dry lengths and helps hair feel softer.",
+  "points": [
+   "Made for dry, damaged hair.",
+   "Moisturizing and soothing on the scalp.",
+   "Big 400 ml jar."
+  ]
+ },
+ {
+  "out": "jan01-e3-3.png",
+  "layout": "explain",
+  "idx": 3,
+  "of": 5,
+  "name": "Collagen Hair Mask Nuts Oil Hair Conditioner",
+  "price": "$31.99 CAD",
+  "photo": "/tmp/w/ph/col6.jpg",
+  "kicker": "How to use",
+  "headline": "Ten minutes,<br>four steps.",
+  "steps": [
+   "Wash your hair and towel dry.",
+   "Spread the cream through your hair.",
+   "Wait 5 to 10 minutes.",
+   "Rinse thoroughly and style as usual."
+  ],
+  "note": "Once a week, or whenever hair asks."
+ },
+ {
+  "out": "jan01-e3-4.png",
+  "layout": "explain",
+  "idx": 4,
+  "of": 5,
+  "name": "Collagen Hair Mask Nuts Oil Hair Conditioner",
+  "price": "$31.99 CAD",
+  "photo": "/tmp/w/ph/col0.jpg",
+  "pos": "45% center",
+  "kicker": "Why it's worth it",
+  "headline": "A salon mood<br>at home.",
+  "points": [
+   "One jar lasts many wash days.",
+   "Only a few quiet minutes, once a week.",
+   "An easy treat at $31.99 CAD."
+  ],
+  "note": "Contains nut oil, so patch test first."
+ },
+ {
+  "out": "jan01-e3-5.png",
+  "layout": "end",
+  "idx": 5,
+  "of": 5,
+  "headline": "Your Everyday Escaped. Delivered."
+ },
+ {
+  "out": "jan01-e4-1.png",
+  "layout": "slide",
+  "idx": 1,
+  "of": 5,
+  "name": "Miss Rose Makeup Kit",
+  "price": "$89.00 CAD",
+  "photo": "/tmp/w/ph/rose5.jpg",
+  "kicker": "Beauty",
+  "headline": "A new year,<br>in full colour.",
+  "bg": "silk"
+ },
+ {
+  "out": "jan01-e4-2.png",
+  "layout": "explain",
+  "idx": 2,
+  "of": 5,
+  "name": "Miss Rose Makeup Kit",
+  "price": "$89.00 CAD",
+  "photo": "/tmp/w/ph/rose3.jpg",
+  "kicker": "What it does",
+  "headline": "Your whole look<br>in one case.",
+  "body": "An all-in-one makeup kit for soft daytime looks and bold evening glam.",
+  "points": [
+   "Eyeshadows, blush and bronzer.",
+   "Lip glosses and applicator brushes.",
+   "Blendable, long-lasting colour."
+  ],
+  "bg": "silk"
+ },
+ {
+  "out": "jan01-e4-3.png",
+  "layout": "explain",
+  "idx": 3,
+  "of": 5,
+  "name": "Miss Rose Makeup Kit",
+  "price": "$89.00 CAD",
+  "photo": "/tmp/w/ph/rose0.jpg",
+  "kicker": "How to use",
+  "headline": "From bare<br>to glam.",
+  "steps": [
+   "Start with a soft neutral shade on the lid.",
+   "Blend a deeper tone into the crease.",
+   "Add blush and bronzer to warm the face.",
+   "Finish with gloss."
+  ],
+  "note": "Play first, perfect later.",
+  "bg": "silk"
+ },
+ {
+  "out": "jan01-e4-4.png",
+  "layout": "explain",
+  "idx": 4,
+  "of": 5,
+  "name": "Miss Rose Makeup Kit",
+  "price": "$89.00 CAD",
+  "photo": "/tmp/w/ph/rose1.jpg",
+  "kicker": "Why you'll love it",
+  "headline": "Room to<br>experiment.",
+  "points": [
+   "Great for beginners and collectors alike.",
+   "Neutrals for work, brights for the weekend.",
+   "One kit for $89.00 CAD instead of piece by piece."
+  ],
+  "note": "Confidence looks good in every shade.",
+  "bg": "silk"
+ },
+ {
+  "out": "jan01-e4-5.png",
+  "layout": "end",
+  "idx": 5,
+  "of": 5,
+  "headline": "Your Everyday Escaped. Delivered.",
+  "bg": "silk"
+ }
+]

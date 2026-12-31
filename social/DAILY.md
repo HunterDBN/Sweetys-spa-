@@ -28,6 +28,7 @@ Hunter: "Christmas/snow/holidays/winter sale ... bursting with christmas, stocki
 - Dec 29 built by the evening run of Dec 27 (spec-2026-12-29.json, holiday/cap29.py, ready/plan-2026-12-29.json). plan_day.py now uses the normal 5 slots outside Dec 13-28: `PYTHONPATH=holiday python3 holiday/plan_day.py 2026-12-29 dec29 e1,e2,e3,s1,e4 cap29 ready/plan-2026-12-29.json`. Still unposted from the old Dec 13 batch, with specs in spec-2026-12-13.json on branch claude/project-thread-hl008d: talking dog buttons, fireweed tea, eggshell cup, smart scale (recheck price, stock and claims before use).
 - Dec 30 built by the evening run of Dec 28 (spec-2026-12-30.json, holiday/cap30.py, ready/plan-2026-12-30.json). It used those four old Dec 13 posts plus the snack bags. The cozy bg has pine and fairy lights, so it reads as Christmas; use linen, silk, marble or blush outside the holidays.
 - Dec 31 built by the evening run of Dec 29 (spec-2026-12-31.json, holiday/cap31.py, ready/plan-2026-12-31.json). The linen bg has roses behind the top right corner, so carousel headlines are hard to read on it; silk, marble and blush read clearly.
+- Jan 1 2027 built by the evening run of Dec 30 (spec-2027-01-01.json, holiday/cap01.py, ready/plan-2027-01-01.json). products.json was at 429 for most of the run, but page 3 alone has over 100 unused in-stock items (kitchen, pet, hair care, fashion, makeup, bags).
 
 
 ## The mix (Hunter, 2026-12-07; applies from Dec 10 2026, Dec 9 and earlier keep the old mix)
