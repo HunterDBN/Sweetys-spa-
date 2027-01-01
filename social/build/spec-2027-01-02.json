@@ -1,0 +1,312 @@
+[
+ {
+  "out": "jan02-e1-1.png",
+  "layout": "slide",
+  "idx": 1,
+  "of": 5,
+  "name": "Magnet Shelf Rack for Refrigerator | Kitchen Organizer",
+  "price": "From $74.99 CAD",
+  "bg": "marble",
+  "photo": "/tmp/w/ph/mag1.jpg",
+  "kicker": "Kitchen reset",
+  "headline": "Your fridge,<br>put to work.",
+  "was": "$84.99"
+ },
+ {
+  "out": "jan02-e1-2.png",
+  "layout": "explain",
+  "idx": 2,
+  "of": 5,
+  "name": "Magnet Shelf Rack for Refrigerator | Kitchen Organizer",
+  "price": "From $74.99 CAD",
+  "bg": "marble",
+  "photo": "/tmp/w/ph/mag5.jpg",
+  "kicker": "What it does",
+  "headline": "Storage without<br>a single drill hole.",
+  "body": "A magnetic iron rack that turns the side of your fridge into extra kitchen storage.",
+  "points": [
+   "A tray for seasonings, wraps and foil.",
+   "A middle bar for paper towel.",
+   "A lower rail for towels and tools."
+  ]
+ },
+ {
+  "out": "jan02-e1-3.png",
+  "layout": "explain",
+  "idx": 3,
+  "of": 5,
+  "name": "Magnet Shelf Rack for Refrigerator | Kitchen Organizer",
+  "price": "From $74.99 CAD",
+  "bg": "marble",
+  "photo": "/tmp/w/ph/mag2.jpg",
+  "kicker": "How to use",
+  "headline": "Up in<br>a minute.",
+  "steps": [
+   "Wipe a flat, magnetic side of the fridge.",
+   "Press the rack into place.",
+   "Load the heavier items first, slowly.",
+   "Hang towels and tools underneath."
+  ],
+  "note": "One clear counter changes the whole room."
+ },
+ {
+  "out": "jan02-e1-4.png",
+  "layout": "explain",
+  "idx": 4,
+  "of": 5,
+  "name": "Magnet Shelf Rack for Refrigerator | Kitchen Organizer",
+  "price": "From $74.99 CAD",
+  "bg": "marble",
+  "photo": "/tmp/w/ph/mag4.jpg",
+  "kicker": "Why it's worth it",
+  "headline": "Small kitchen,<br>big relief.",
+  "points": [
+   "Frees up drawer and counter space.",
+   "Powder-coated finish in black or white.",
+   "Slim fit at 24.5 x 7.5 x 34 cm.",
+   "Now from $74.99 CAD, was $84.99."
+  ],
+  "note": "Everything in reach, nothing in the way."
+ },
+ {
+  "out": "jan02-e1-5.png",
+  "layout": "end",
+  "idx": 5,
+  "of": 5,
+  "headline": "Your Everyday Escaped. Delivered.",
+  "bg": "marble"
+ },
+ {
+  "out": "jan02-e2-1.png",
+  "layout": "slide",
+  "idx": 1,
+  "of": 5,
+  "name": "Cat Dog Water Bowl Anti Splash Design",
+  "price": "From $69.99 CAD",
+  "bg": "silk",
+  "photo": "/tmp/w/ph/bowl0.jpg",
+  "kicker": "Pet space",
+  "headline": "Big sips,<br>dry floors.",
+  "was": "$99.99"
+ },
+ {
+  "out": "jan02-e2-2.png",
+  "layout": "explain",
+  "idx": 2,
+  "of": 5,
+  "name": "Cat Dog Water Bowl Anti Splash Design",
+  "price": "From $69.99 CAD",
+  "bg": "silk",
+  "photo": "/tmp/w/ph/bowl1.jpg",
+  "kicker": "What it does",
+  "headline": "Water stays<br>in the bowl.",
+  "body": "A floating plate lets up just enough water for each sip, so less ends up on the floor.",
+  "points": [
+   "Helps keep chins and beards drier.",
+   "Encourages slower drinking.",
+   "Non-slip mat on the bottom."
+  ]
+ },
+ {
+  "out": "jan02-e2-3.png",
+  "layout": "explain",
+  "idx": 3,
+  "of": 5,
+  "name": "Cat Dog Water Bowl Anti Splash Design",
+  "price": "From $69.99 CAD",
+  "bg": "silk",
+  "photo": "/tmp/w/ph/bowl2.jpg",
+  "kicker": "How to use",
+  "headline": "Fill, float,<br>relax.",
+  "steps": [
+   "Fill the bowl with fresh water.",
+   "Set the floating plate and frame on top.",
+   "Place it on a flat spot and let them sip.",
+   "Take it apart for a weekly clean."
+  ],
+  "note": "Fresh water is a small daily kindness."
+ },
+ {
+  "out": "jan02-e2-4.png",
+  "layout": "explain",
+  "idx": 4,
+  "of": 5,
+  "name": "Cat Dog Water Bowl Anti Splash Design",
+  "price": "From $69.99 CAD",
+  "bg": "silk",
+  "photo": "/tmp/w/ph/bowl3.jpg",
+  "pos": "70% center",
+  "kicker": "Why you'll love it",
+  "headline": "Less mopping,<br>more cuddles.",
+  "points": [
+   "Holds 1.5 L, with a 2 L option.",
+   "Works at home, in the car or on a trip.",
+   "Comes in grey, white, blue and pink.",
+   "Now from $69.99 CAD, was $99.99."
+  ],
+  "note": "For messy drinkers we adore anyway."
+ },
+ {
+  "out": "jan02-e2-5.png",
+  "layout": "end",
+  "idx": 5,
+  "of": 5,
+  "headline": "Your Everyday Escaped. Delivered.",
+  "bg": "silk"
+ },
+ {
+  "out": "jan02-e3-1.png",
+  "layout": "slide",
+  "idx": 1,
+  "of": 5,
+  "name": "Foaming Cleanser",
+  "price": "$37.00 CAD",
+  "photo": "/tmp/w/ph/fc2.jpg",
+  "kicker": "Skin care",
+  "headline": "Wash the week<br>right off."
+ },
+ {
+  "out": "jan02-e3-2.png",
+  "layout": "explain",
+  "idx": 2,
+  "of": 5,
+  "name": "Foaming Cleanser",
+  "price": "$37.00 CAD",
+  "photo": "/tmp/w/ph/fc0.png",
+  "kicker": "What it does",
+  "headline": "Clean skin,<br>never tight.",
+  "body": "A gentle foaming cleanser that lifts away dirt without stripping your skin.",
+  "points": [
+   "Removes makeup, excess oil and debris.",
+   "Leaves skin refreshed and balanced.",
+   "Made for dry, oily and combination skin."
+  ]
+ },
+ {
+  "out": "jan02-e3-3.png",
+  "layout": "explain",
+  "idx": 3,
+  "of": 5,
+  "name": "Foaming Cleanser",
+  "price": "$37.00 CAD",
+  "photo": "/tmp/w/ph/fc2.jpg",
+  "kicker": "How to use",
+  "headline": "One minute,<br>four steps.",
+  "steps": [
+   "Wet your face with lukewarm water.",
+   "Work a small amount into a foam.",
+   "Massage in gentle circles.",
+   "Rinse well and pat dry."
+  ],
+  "note": "Follow with your moisturizer."
+ },
+ {
+  "out": "jan02-e3-4.png",
+  "layout": "explain",
+  "idx": 4,
+  "of": 5,
+  "name": "Foaming Cleanser",
+  "price": "$37.00 CAD",
+  "photo": "/tmp/w/ph/fc0.png",
+  "kicker": "Why it's worth it",
+  "headline": "The step that<br>starts it all.",
+  "points": [
+   "One cleanser for morning and night.",
+   "Oat amino acids, aloe and chamomile.",
+   "90 ml tube that travels well."
+  ],
+  "note": "Small rituals, kept daily, add up."
+ },
+ {
+  "out": "jan02-e3-5.png",
+  "layout": "end",
+  "idx": 5,
+  "of": 5,
+  "headline": "Your Everyday Escaped. Delivered."
+ },
+ {
+  "out": "jan02-s1.png",
+  "layout": "arch",
+  "photo": "/tmp/w/ph/bag0.jpg",
+  "kicker": "Night out",
+  "headline": "Carry a little<br>sparkle.",
+  "name": "Crystal Ball Bag",
+  "price": "$95.00 CAD",
+  "was": "$200.00"
+ },
+ {
+  "out": "jan02-e4-1.png",
+  "layout": "slide",
+  "idx": 1,
+  "of": 5,
+  "name": "24 Mod Crystal Inspired Retro Table Lamp",
+  "price": "$86.99 CAD",
+  "bg": "marble",
+  "photo": "/tmp/w/ph/lamp0.jpg",
+  "kicker": "Healthy home",
+  "headline": "Soft light,<br>slow evening."
+ },
+ {
+  "out": "jan02-e4-2.png",
+  "layout": "explain",
+  "idx": 2,
+  "of": 5,
+  "name": "24 Mod Crystal Inspired Retro Table Lamp",
+  "price": "$86.99 CAD",
+  "bg": "marble",
+  "photo": "/tmp/w/ph/lamp3.jpg",
+  "kicker": "What it does",
+  "headline": "A warm glow<br>with sparkle.",
+  "body": "A 24 inch table lamp with clear beaded rings and a soft white drum shade.",
+  "points": [
+   "Silver chrome metal and acrylic beads.",
+   "Cotton and linen blend shade.",
+   "In-line on/off switch on the cord."
+  ]
+ },
+ {
+  "out": "jan02-e4-3.png",
+  "layout": "explain",
+  "idx": 3,
+  "of": 5,
+  "name": "24 Mod Crystal Inspired Retro Table Lamp",
+  "price": "$86.99 CAD",
+  "bg": "marble",
+  "photo": "/tmp/w/ph/lamp2.jpg",
+  "kicker": "How to use",
+  "headline": "Set the mood<br>in four steps.",
+  "steps": [
+   "Place it on a nightstand or side table.",
+   "Add one A19 bulb (E26 base, up to 100 watts).",
+   "Choose a warm bulb for a cozy glow.",
+   "Wipe with a damp cloth when dusty."
+  ],
+  "note": "Overhead lights off, shoulders down."
+ },
+ {
+  "out": "jan02-e4-4.png",
+  "layout": "explain",
+  "idx": 4,
+  "of": 5,
+  "name": "24 Mod Crystal Inspired Retro Table Lamp",
+  "price": "$86.99 CAD",
+  "bg": "marble",
+  "photo": "/tmp/w/ph/lamp1.jpg",
+  "kicker": "Why you'll love it",
+  "headline": "Pretty on,<br>pretty off.",
+  "points": [
+   "Crystal-inspired look for $86.99 CAD.",
+   "Takes LED, CFL or incandescent bulbs.",
+   "UL listed."
+  ],
+  "note": "Your corner of calm, lit up."
+ },
+ {
+  "out": "jan02-e4-5.png",
+  "layout": "end",
+  "idx": 5,
+  "of": 5,
+  "headline": "Your Everyday Escaped. Delivered.",
+  "bg": "marble"
+ }
+]
