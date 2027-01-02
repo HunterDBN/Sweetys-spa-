@@ -1,0 +1,314 @@
+[
+ {
+  "out": "jan03-e1-1.png",
+  "layout": "slide",
+  "idx": 1,
+  "of": 5,
+  "name": "Kitchen Knife Rack Storage Rack Dish Chopsticks Chopping Board Pot Cover",
+  "price": "$55.99 CAD",
+  "bg": "marble",
+  "photo": "/tmp/w/ph/kr1.jpg",
+  "kicker": "Kitchen reset",
+  "headline": "One tidy spot<br>for every tool.",
+  "was": "$79.99"
+ },
+ {
+  "out": "jan03-e1-2.png",
+  "layout": "explain",
+  "idx": 2,
+  "of": 5,
+  "name": "Kitchen Knife Rack Storage Rack Dish Chopsticks Chopping Board Pot Cover",
+  "price": "$55.99 CAD",
+  "bg": "marble",
+  "photo": "/tmp/w/ph/kr7.jpg",
+  "kicker": "What it does",
+  "headline": "Your counter,<br>calm again.",
+  "body": "A slim countertop rack that gathers the tools you reach for while you cook.",
+  "points": [
+   "Slots for large and small knives.",
+   "A bin for chopsticks and cutlery.",
+   "Room behind for a cutting board."
+  ]
+ },
+ {
+  "out": "jan03-e1-3.png",
+  "layout": "explain",
+  "idx": 3,
+  "of": 5,
+  "name": "Kitchen Knife Rack Storage Rack Dish Chopsticks Chopping Board Pot Cover",
+  "price": "$55.99 CAD",
+  "bg": "marble",
+  "photo": "/tmp/w/ph/kr2.jpg",
+  "kicker": "How to use",
+  "headline": "Set it up<br>once.",
+  "steps": [
+   "Place it on a flat, dry counter.",
+   "Slide clean, dry knives into the slots.",
+   "Stand the cutting board at the back.",
+   "Empty the little drip drawer as needed."
+  ],
+  "note": "Keep knives out of reach of little hands."
+ },
+ {
+  "out": "jan03-e1-4.png",
+  "layout": "explain",
+  "idx": 4,
+  "of": 5,
+  "name": "Kitchen Knife Rack Storage Rack Dish Chopsticks Chopping Board Pot Cover",
+  "price": "$55.99 CAD",
+  "bg": "marble",
+  "photo": "/tmp/w/ph/kr6.jpg",
+  "kicker": "Why it's worth it",
+  "headline": "Less digging,<br>more cooking.",
+  "points": [
+   "Replaces the knife block and utensil jar.",
+   "Hooks on the side for small tools.",
+   "Comes in Milky White and Dark Green.",
+   "Now $55.99 CAD, was $79.99."
+  ],
+  "note": "A clear counter is a clear start."
+ },
+ {
+  "out": "jan03-e1-5.png",
+  "layout": "end",
+  "idx": 5,
+  "of": 5,
+  "headline": "Your Everyday Escaped. Delivered.",
+  "bg": "marble"
+ },
+ {
+  "out": "jan03-e2-1.png",
+  "layout": "slide",
+  "idx": 1,
+  "of": 5,
+  "name": "Relaxing and Removable Washable Pet Sleeping cushion",
+  "price": "From $59.99 CAD",
+  "bg": "silk",
+  "photo": "/tmp/w/ph/pc1.jpg",
+  "kicker": "Pet space",
+  "headline": "The softest<br>nap in the house.",
+  "was": "$84.99"
+ },
+ {
+  "out": "jan03-e2-2.png",
+  "layout": "explain",
+  "idx": 2,
+  "of": 5,
+  "name": "Relaxing and Removable Washable Pet Sleeping cushion",
+  "price": "From $59.99 CAD",
+  "bg": "silk",
+  "photo": "/tmp/w/ph/pc0.jpg",
+  "kicker": "What it does",
+  "headline": "A bed they<br>can sprawl on.",
+  "body": "A plush, ribbed cushion that gives your dog or cat a soft place to stretch right out.",
+  "points": [
+   "Padded with PP cotton filling.",
+   "Removable cover for easy cleaning.",
+   "Light enough to move room to room."
+  ]
+ },
+ {
+  "out": "jan03-e2-3.png",
+  "layout": "explain",
+  "idx": 3,
+  "of": 5,
+  "name": "Relaxing and Removable Washable Pet Sleeping cushion",
+  "price": "From $59.99 CAD",
+  "bg": "silk",
+  "photo": "/tmp/w/ph/pc3.jpg",
+  "kicker": "How to use",
+  "headline": "Four steps<br>to nap time.",
+  "steps": [
+   "Measure your pet stretched out.",
+   "Pick the size that gives them extra room.",
+   "Set it in their favourite quiet corner.",
+   "Take the cover off and machine wash."
+  ],
+  "note": "Their corner of calm, always fresh."
+ },
+ {
+  "out": "jan03-e2-4.png",
+  "layout": "explain",
+  "idx": 4,
+  "of": 5,
+  "name": "Relaxing and Removable Washable Pet Sleeping cushion",
+  "price": "From $59.99 CAD",
+  "bg": "silk",
+  "photo": "/tmp/w/ph/pc4.jpg",
+  "kicker": "Why you'll love it",
+  "headline": "Fresh bed,<br>happy pup.",
+  "points": [
+   "Four sizes, from L up to 3XL.",
+   "Comes in green and blue grey.",
+   "Washable, so it stays fresh for longer.",
+   "From $59.99 CAD, was $84.99."
+  ],
+  "note": "Good rest looks good on everyone."
+ },
+ {
+  "out": "jan03-e2-5.png",
+  "layout": "end",
+  "idx": 5,
+  "of": 5,
+  "headline": "Your Everyday Escaped. Delivered.",
+  "bg": "silk"
+ },
+ {
+  "out": "jan03-e3-1.png",
+  "layout": "slide",
+  "idx": 1,
+  "of": 5,
+  "name": "Facial Scrub",
+  "price": "$44.50 CAD",
+  "photo": "/tmp/w/ph/sc4.png",
+  "kicker": "Skin care",
+  "headline": "Smooth starts<br>here."
+ },
+ {
+  "out": "jan03-e3-2.png",
+  "layout": "explain",
+  "idx": 2,
+  "of": 5,
+  "name": "Facial Scrub",
+  "price": "$44.50 CAD",
+  "photo": "/tmp/w/ph/sc0.png",
+  "kicker": "What it does",
+  "headline": "Buffs away<br>the dull.",
+  "body": "A gentle exfoliating scrub with rounded jojoba beads that lift away dead skin cells.",
+  "points": [
+   "Leaves skin feeling smooth and polished.",
+   "Made with vitamins C, E and A.",
+   "For dry, oily and combination skin."
+  ]
+ },
+ {
+  "out": "jan03-e3-3.png",
+  "layout": "explain",
+  "idx": 3,
+  "of": 5,
+  "name": "Facial Scrub",
+  "price": "$44.50 CAD",
+  "photo": "/tmp/w/ph/sc3.jpg",
+  "kicker": "How to use",
+  "headline": "A two minute<br>polish.",
+  "steps": [
+   "Cleanse, then leave skin damp.",
+   "Massage in light, slow circles.",
+   "Skip the eye area and any sore spots.",
+   "Rinse well and follow with moisturizer."
+  ],
+  "note": "Start with once a week and see how skin feels."
+ },
+ {
+  "out": "jan03-e3-4.png",
+  "layout": "explain",
+  "idx": 4,
+  "of": 5,
+  "name": "Facial Scrub",
+  "price": "$44.50 CAD",
+  "photo": "/tmp/w/ph/sc4.png",
+  "kicker": "Why it's worth it",
+  "headline": "Small tube,<br>big glow.",
+  "points": [
+   "Rounded jojoba beads keep it gentle.",
+   "Helps skin look brighter and fresher.",
+   "60 ml tube that fits any shelf or bag."
+  ],
+  "note": "Let go of what you no longer need."
+ },
+ {
+  "out": "jan03-e3-5.png",
+  "layout": "end",
+  "idx": 5,
+  "of": 5,
+  "headline": "Your Everyday Escaped. Delivered."
+ },
+ {
+  "out": "jan03-s1.png",
+  "layout": "arch",
+  "photo": "/tmp/w/ph/sb177187.jpg",
+  "pos": "center 74%",
+  "kicker": "Under $20",
+  "headline": "A little love<br>in every mist.",
+  "name": "heart glass spray bottle",
+  "price": "$16.00 CAD"
+ },
+ {
+  "out": "jan03-e4-1.png",
+  "layout": "slide",
+  "idx": 1,
+  "of": 5,
+  "name": "Couple Bathrobe Long Pajamas Homewear",
+  "price": "$54.99 CAD",
+  "bg": "marble",
+  "photo": "/tmp/w/ph/br0.jpg",
+  "pos": "center 12%",
+  "kicker": "Slow mornings",
+  "headline": "Stay in the robe<br>a little longer.",
+  "was": "$78.99"
+ },
+ {
+  "out": "jan03-e4-2.png",
+  "layout": "explain",
+  "idx": 2,
+  "of": 5,
+  "name": "Couple Bathrobe Long Pajamas Homewear",
+  "price": "$54.99 CAD",
+  "bg": "marble",
+  "photo": "/tmp/w/ph/br9.jpg",
+  "kicker": "What it does",
+  "headline": "Soft from<br>neck to knee.",
+  "body": "A long, plush robe to wrap up in after a shower or on a slow Sunday at home.",
+  "points": [
+   "Cozy shawl collar.",
+   "Tie belt for an easy fit.",
+   "Two front pockets."
+  ]
+ },
+ {
+  "out": "jan03-e4-3.png",
+  "layout": "explain",
+  "idx": 3,
+  "of": 5,
+  "name": "Couple Bathrobe Long Pajamas Homewear",
+  "price": "$54.99 CAD",
+  "bg": "marble",
+  "photo": "/tmp/w/ph/br1.jpg",
+  "kicker": "How to use",
+  "headline": "Make it<br>a ritual.",
+  "steps": [
+   "Hang it within reach of the shower.",
+   "Wrap up and tie the belt.",
+   "Pour something warm.",
+   "Take ten quiet minutes, no phone."
+  ],
+  "note": "Rest counts as getting something done."
+ },
+ {
+  "out": "jan03-e4-4.png",
+  "layout": "explain",
+  "idx": 4,
+  "of": 5,
+  "name": "Couple Bathrobe Long Pajamas Homewear",
+  "price": "$54.99 CAD",
+  "bg": "marble",
+  "photo": "/tmp/w/ph/br8.jpg",
+  "kicker": "Why you'll love it",
+  "headline": "Pick a colour,<br>or match.",
+  "points": [
+   "Six colours, including matcha and camel.",
+   "Size L. Asian sizing runs smaller.",
+   "Sold as one robe, so add two to match.",
+   "Now $54.99 CAD, was $78.99."
+  ],
+  "note": "Check the size chart before you order."
+ },
+ {
+  "out": "jan03-e4-5.png",
+  "layout": "end",
+  "idx": 5,
+  "of": 5,
+  "headline": "Your Everyday Escaped. Delivered.",
+  "bg": "marble"
+ }
+]
